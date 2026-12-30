@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this map or data, please cite it, and cite the Africa Visa Openness Index for the visa rules."
+type: dataset
+title: "Open Skies and Closed Borders"
+version: "2026-12-30"
+authors:
+  - family-names: Leeds
+    given-names: Asia
+url: "https://asialeeds.github.io/open-skies/"
