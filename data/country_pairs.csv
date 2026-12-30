@@ -1,0 +1,2863 @@
+destination,traveler_from,requirement,both_signed
+Algeria,Angola,visa before travel,no
+Algeria,Benin,visa before travel,no
+Algeria,Botswana,visa before travel,no
+Algeria,Burkina Faso,visa before travel,no
+Algeria,Burundi,visa before travel,no
+Algeria,Cabo Verde,visa before travel,no
+Algeria,Cameroon,visa before travel,no
+Algeria,Central African Republic,visa before travel,no
+Algeria,Chad,visa before travel,no
+Algeria,Comoros,visa before travel,no
+Algeria,Côte d’Ivoire,visa before travel,no
+Algeria,Democratic Republic of Congo,visa before travel,no
+Algeria,Djibouti,visa before travel,no
+Algeria,Egypt,visa before travel,no
+Algeria,Equatorial Guinea,visa before travel,no
+Algeria,Eritrea,visa before travel,no
+Algeria,Eswatini,visa before travel,no
+Algeria,Ethiopia,visa before travel,no
+Algeria,Gabon,visa before travel,no
+Algeria,Ghana,visa before travel,no
+Algeria,Guinea,visa before travel,no
+Algeria,Guinea-Bissau,visa before travel,no
+Algeria,Kenya,visa before travel,no
+Algeria,Lesotho,visa before travel,no
+Algeria,Liberia,visa before travel,no
+Algeria,Libya,visa-free,no
+Algeria,Madagascar,visa before travel,no
+Algeria,Malawi,visa before travel,no
+Algeria,Mali,visa-free,no
+Algeria,Mauritania,visa-free,no
+Algeria,Mauritius,visa before travel,no
+Algeria,Morocco,visa before travel,no
+Algeria,Mozambique,visa before travel,no
+Algeria,Namibia,visa before travel,no
+Algeria,Niger,visa before travel,no
+Algeria,Nigeria,visa before travel,no
+Algeria,Republic of the Congo,visa before travel,no
+Algeria,Rwanda,visa before travel,no
+Algeria,Senegal,visa before travel,no
+Algeria,Seychelles,visa-free,no
+Algeria,Sierra Leone,visa before travel,no
+Algeria,Somalia,visa before travel,no
+Algeria,South Africa,visa before travel,no
+Algeria,South Sudan,visa before travel,no
+Algeria,Sudan,visa before travel,no
+Algeria,São Tomé and Príncipe,visa before travel,no
+Algeria,Tanzania,visa before travel,no
+Algeria,The Gambia,visa before travel,no
+Algeria,Togo,visa before travel,no
+Algeria,Tunisia,visa-free,no
+Algeria,Uganda,visa before travel,no
+Algeria,Zambia,visa before travel,no
+Algeria,Zimbabwe,visa before travel,no
+Angola,Algeria,visa-free,no
+Angola,Benin,visa before travel,yes
+Angola,Botswana,visa-free,yes
+Angola,Burkina Faso,visa before travel,yes
+Angola,Burundi,visa before travel,no
+Angola,Cabo Verde,visa-free,yes
+Angola,Cameroon,visa before travel,yes
+Angola,Central African Republic,visa before travel,yes
+Angola,Chad,visa before travel,yes
+Angola,Comoros,visa before travel,no
+Angola,Côte d’Ivoire,visa before travel,yes
+Angola,Democratic Republic of Congo,visa before travel,yes
+Angola,Djibouti,visa before travel,no
+Angola,Egypt,visa before travel,yes
+Angola,Equatorial Guinea,visa-free,yes
+Angola,Eritrea,visa before travel,no
+Angola,Eswatini,visa-free,yes
+Angola,Ethiopia,visa before travel,yes
+Angola,Gabon,visa before travel,yes
+Angola,Ghana,visa before travel,yes
+Angola,Guinea,visa before travel,yes
+Angola,Guinea-Bissau,visa before travel,yes
+Angola,Kenya,visa before travel,yes
+Angola,Lesotho,visa-free,yes
+Angola,Liberia,visa before travel,yes
+Angola,Libya,visa before travel,no
+Angola,Madagascar,visa-free,no
+Angola,Malawi,visa-free,yes
+Angola,Mali,visa before travel,yes
+Angola,Mauritania,visa before travel,no
+Angola,Mauritius,visa-free,no
+Angola,Morocco,visa-free,yes
+Angola,Mozambique,visa-free,yes
+Angola,Namibia,visa-free,yes
+Angola,Niger,visa before travel,yes
+Angola,Nigeria,visa before travel,yes
+Angola,Republic of the Congo,visa before travel,yes
+Angola,Rwanda,visa-free,yes
+Angola,Senegal,visa before travel,yes
+Angola,Seychelles,visa-free,no
+Angola,Sierra Leone,visa before travel,yes
+Angola,Somalia,visa before travel,no
+Angola,South Africa,visa-free,yes
+Angola,South Sudan,visa before travel,no
+Angola,Sudan,visa before travel,no
+Angola,São Tomé and Príncipe,visa before travel,yes
+Angola,Tanzania,visa-free,no
+Angola,The Gambia,visa before travel,yes
+Angola,Togo,visa before travel,yes
+Angola,Tunisia,visa before travel,no
+Angola,Uganda,visa before travel,no
+Angola,Zambia,visa-free,yes
+Angola,Zimbabwe,visa-free,yes
+Benin,Algeria,visa-free,no
+Benin,Angola,visa-free,yes
+Benin,Botswana,visa-free,yes
+Benin,Burkina Faso,visa-free,yes
+Benin,Burundi,visa-free,no
+Benin,Cabo Verde,visa-free,yes
+Benin,Cameroon,visa-free,yes
+Benin,Central African Republic,visa-free,yes
+Benin,Chad,visa-free,yes
+Benin,Comoros,visa-free,no
+Benin,Côte d’Ivoire,visa-free,yes
+Benin,Democratic Republic of Congo,visa-free,yes
+Benin,Djibouti,visa-free,no
+Benin,Egypt,visa-free,yes
+Benin,Equatorial Guinea,visa-free,yes
+Benin,Eritrea,visa-free,no
+Benin,Eswatini,visa-free,yes
+Benin,Ethiopia,visa-free,yes
+Benin,Gabon,visa-free,yes
+Benin,Ghana,visa-free,yes
+Benin,Guinea,visa-free,yes
+Benin,Guinea-Bissau,visa-free,yes
+Benin,Kenya,visa-free,yes
+Benin,Lesotho,visa-free,yes
+Benin,Liberia,visa-free,yes
+Benin,Libya,visa-free,no
+Benin,Madagascar,visa-free,no
+Benin,Malawi,visa-free,yes
+Benin,Mali,visa-free,yes
+Benin,Mauritania,visa-free,no
+Benin,Mauritius,visa-free,no
+Benin,Morocco,visa-free,yes
+Benin,Mozambique,visa-free,yes
+Benin,Namibia,visa-free,yes
+Benin,Niger,visa-free,yes
+Benin,Nigeria,visa-free,yes
+Benin,Republic of the Congo,visa-free,yes
+Benin,Rwanda,visa-free,yes
+Benin,Senegal,visa-free,yes
+Benin,Seychelles,visa-free,no
+Benin,Sierra Leone,visa-free,yes
+Benin,Somalia,visa-free,no
+Benin,South Africa,visa-free,yes
+Benin,South Sudan,visa-free,no
+Benin,Sudan,visa-free,no
+Benin,São Tomé and Príncipe,visa-free,yes
+Benin,Tanzania,visa-free,no
+Benin,The Gambia,visa-free,yes
+Benin,Togo,visa-free,yes
+Benin,Tunisia,visa-free,no
+Benin,Uganda,visa-free,no
+Benin,Zambia,visa-free,yes
+Benin,Zimbabwe,visa-free,yes
+Botswana,Algeria,visa-free,no
+Botswana,Angola,visa-free,yes
+Botswana,Benin,visa before travel,yes
+Botswana,Burkina Faso,visa before travel,yes
+Botswana,Burundi,visa before travel,no
+Botswana,Cabo Verde,visa before travel,yes
+Botswana,Cameroon,visa before travel,yes
+Botswana,Central African Republic,visa before travel,yes
+Botswana,Chad,visa before travel,yes
+Botswana,Comoros,visa before travel,no
+Botswana,Côte d’Ivoire,visa before travel,yes
+Botswana,Democratic Republic of Congo,visa before travel,yes
+Botswana,Djibouti,visa before travel,no
+Botswana,Egypt,visa before travel,yes
+Botswana,Equatorial Guinea,visa before travel,yes
+Botswana,Eritrea,visa before travel,no
+Botswana,Eswatini,visa-free,yes
+Botswana,Ethiopia,visa before travel,yes
+Botswana,Gabon,visa before travel,yes
+Botswana,Ghana,visa before travel,yes
+Botswana,Guinea,visa before travel,yes
+Botswana,Guinea-Bissau,visa before travel,yes
+Botswana,Kenya,visa-free,yes
+Botswana,Lesotho,visa-free,yes
+Botswana,Liberia,visa before travel,yes
+Botswana,Libya,visa before travel,no
+Botswana,Madagascar,visa before travel,no
+Botswana,Malawi,visa-free,yes
+Botswana,Mali,visa before travel,yes
+Botswana,Mauritania,visa before travel,no
+Botswana,Mauritius,visa-free,no
+Botswana,Morocco,visa before travel,yes
+Botswana,Mozambique,visa-free,yes
+Botswana,Namibia,visa-free,yes
+Botswana,Niger,visa before travel,yes
+Botswana,Nigeria,visa before travel,yes
+Botswana,Republic of the Congo,visa before travel,yes
+Botswana,Rwanda,visa before travel,yes
+Botswana,Senegal,visa before travel,yes
+Botswana,Seychelles,visa-free,no
+Botswana,Sierra Leone,visa-free,yes
+Botswana,Somalia,visa before travel,no
+Botswana,South Africa,visa-free,yes
+Botswana,South Sudan,visa-free,no
+Botswana,Sudan,visa before travel,no
+Botswana,São Tomé and Príncipe,visa before travel,yes
+Botswana,Tanzania,visa-free,no
+Botswana,The Gambia,visa-free,yes
+Botswana,Togo,visa before travel,yes
+Botswana,Tunisia,visa before travel,no
+Botswana,Uganda,visa-free,no
+Botswana,Zambia,visa-free,yes
+Botswana,Zimbabwe,visa-free,yes
+Burkina Faso,Algeria,visa before travel,no
+Burkina Faso,Angola,visa before travel,yes
+Burkina Faso,Benin,visa-free,yes
+Burkina Faso,Botswana,visa before travel,yes
+Burkina Faso,Burundi,visa before travel,no
+Burkina Faso,Cabo Verde,visa-free,yes
+Burkina Faso,Cameroon,visa before travel,yes
+Burkina Faso,Central African Republic,visa-free,yes
+Burkina Faso,Chad,visa before travel,yes
+Burkina Faso,Comoros,visa before travel,no
+Burkina Faso,Côte d’Ivoire,visa-free,yes
+Burkina Faso,Democratic Republic of Congo,visa before travel,yes
+Burkina Faso,Djibouti,visa before travel,no
+Burkina Faso,Egypt,visa before travel,yes
+Burkina Faso,Equatorial Guinea,visa before travel,yes
+Burkina Faso,Eritrea,visa before travel,no
+Burkina Faso,Eswatini,visa before travel,yes
+Burkina Faso,Ethiopia,visa before travel,yes
+Burkina Faso,Gabon,visa before travel,yes
+Burkina Faso,Ghana,visa-free,yes
+Burkina Faso,Guinea,visa-free,yes
+Burkina Faso,Guinea-Bissau,visa-free,yes
+Burkina Faso,Kenya,visa before travel,yes
+Burkina Faso,Lesotho,visa before travel,yes
+Burkina Faso,Liberia,visa-free,yes
+Burkina Faso,Libya,visa before travel,no
+Burkina Faso,Madagascar,visa before travel,no
+Burkina Faso,Malawi,visa before travel,yes
+Burkina Faso,Mali,visa-free,yes
+Burkina Faso,Mauritania,visa-free,no
+Burkina Faso,Mauritius,visa before travel,no
+Burkina Faso,Morocco,visa-free,yes
+Burkina Faso,Mozambique,visa before travel,yes
+Burkina Faso,Namibia,visa before travel,yes
+Burkina Faso,Niger,visa-free,yes
+Burkina Faso,Nigeria,visa-free,yes
+Burkina Faso,Republic of the Congo,visa before travel,yes
+Burkina Faso,Rwanda,visa-free,yes
+Burkina Faso,Senegal,visa-free,yes
+Burkina Faso,Seychelles,visa before travel,no
+Burkina Faso,Sierra Leone,visa-free,yes
+Burkina Faso,Somalia,visa before travel,no
+Burkina Faso,South Africa,visa before travel,yes
+Burkina Faso,South Sudan,visa before travel,no
+Burkina Faso,Sudan,visa before travel,no
+Burkina Faso,São Tomé and Príncipe,visa before travel,yes
+Burkina Faso,Tanzania,visa before travel,no
+Burkina Faso,The Gambia,visa-free,yes
+Burkina Faso,Togo,visa-free,yes
+Burkina Faso,Tunisia,visa-free,no
+Burkina Faso,Uganda,visa before travel,no
+Burkina Faso,Zambia,visa before travel,yes
+Burkina Faso,Zimbabwe,visa before travel,yes
+Burundi,Algeria,visa on arrival,no
+Burundi,Angola,visa on arrival,no
+Burundi,Benin,visa on arrival,no
+Burundi,Botswana,visa on arrival,no
+Burundi,Burkina Faso,visa on arrival,no
+Burundi,Cabo Verde,visa on arrival,no
+Burundi,Cameroon,visa on arrival,no
+Burundi,Central African Republic,visa on arrival,no
+Burundi,Chad,visa on arrival,no
+Burundi,Comoros,visa on arrival,no
+Burundi,Côte d’Ivoire,visa on arrival,no
+Burundi,Democratic Republic of Congo,visa-free,no
+Burundi,Djibouti,visa on arrival,no
+Burundi,Egypt,visa on arrival,no
+Burundi,Equatorial Guinea,visa on arrival,no
+Burundi,Eritrea,visa on arrival,no
+Burundi,Eswatini,visa on arrival,no
+Burundi,Ethiopia,visa on arrival,no
+Burundi,Gabon,visa on arrival,no
+Burundi,Ghana,visa on arrival,no
+Burundi,Guinea,visa on arrival,no
+Burundi,Guinea-Bissau,visa on arrival,no
+Burundi,Kenya,visa-free,no
+Burundi,Lesotho,visa on arrival,no
+Burundi,Liberia,visa on arrival,no
+Burundi,Libya,visa on arrival,no
+Burundi,Madagascar,visa on arrival,no
+Burundi,Malawi,visa on arrival,no
+Burundi,Mali,visa on arrival,no
+Burundi,Mauritania,visa on arrival,no
+Burundi,Mauritius,visa on arrival,no
+Burundi,Morocco,visa on arrival,no
+Burundi,Mozambique,visa on arrival,no
+Burundi,Namibia,visa on arrival,no
+Burundi,Niger,visa on arrival,no
+Burundi,Nigeria,visa on arrival,no
+Burundi,Republic of the Congo,visa on arrival,no
+Burundi,Rwanda,visa-free,no
+Burundi,Senegal,visa on arrival,no
+Burundi,Seychelles,visa on arrival,no
+Burundi,Sierra Leone,visa on arrival,no
+Burundi,Somalia,visa on arrival,no
+Burundi,South Africa,visa on arrival,no
+Burundi,South Sudan,visa-free,no
+Burundi,Sudan,visa on arrival,no
+Burundi,São Tomé and Príncipe,visa on arrival,no
+Burundi,Tanzania,visa-free,no
+Burundi,The Gambia,visa on arrival,no
+Burundi,Togo,visa on arrival,no
+Burundi,Tunisia,visa on arrival,no
+Burundi,Uganda,visa-free,no
+Burundi,Zambia,visa on arrival,no
+Burundi,Zimbabwe,visa on arrival,no
+Cabo Verde,Algeria,visa before travel,no
+Cabo Verde,Angola,visa-free,yes
+Cabo Verde,Benin,visa-free,yes
+Cabo Verde,Botswana,visa before travel,yes
+Cabo Verde,Burkina Faso,visa-free,yes
+Cabo Verde,Burundi,visa before travel,no
+Cabo Verde,Cameroon,visa before travel,yes
+Cabo Verde,Central African Republic,visa before travel,yes
+Cabo Verde,Chad,visa before travel,yes
+Cabo Verde,Comoros,visa before travel,no
+Cabo Verde,Côte d’Ivoire,visa-free,yes
+Cabo Verde,Democratic Republic of Congo,visa before travel,yes
+Cabo Verde,Djibouti,visa before travel,no
+Cabo Verde,Egypt,visa before travel,yes
+Cabo Verde,Equatorial Guinea,visa on arrival,yes
+Cabo Verde,Eritrea,visa before travel,no
+Cabo Verde,Eswatini,visa before travel,yes
+Cabo Verde,Ethiopia,visa before travel,yes
+Cabo Verde,Gabon,visa before travel,yes
+Cabo Verde,Ghana,visa-free,yes
+Cabo Verde,Guinea,visa-free,yes
+Cabo Verde,Guinea-Bissau,visa-free,yes
+Cabo Verde,Kenya,visa on arrival,yes
+Cabo Verde,Lesotho,visa before travel,yes
+Cabo Verde,Liberia,visa-free,yes
+Cabo Verde,Libya,visa before travel,no
+Cabo Verde,Madagascar,visa before travel,no
+Cabo Verde,Malawi,visa before travel,yes
+Cabo Verde,Mali,visa-free,yes
+Cabo Verde,Mauritania,visa-free,no
+Cabo Verde,Mauritius,visa on arrival,no
+Cabo Verde,Morocco,visa-free,yes
+Cabo Verde,Mozambique,visa on arrival,yes
+Cabo Verde,Namibia,visa before travel,yes
+Cabo Verde,Niger,visa-free,yes
+Cabo Verde,Nigeria,visa-free,yes
+Cabo Verde,Republic of the Congo,visa before travel,yes
+Cabo Verde,Rwanda,visa before travel,yes
+Cabo Verde,Senegal,visa-free,yes
+Cabo Verde,Seychelles,visa on arrival,no
+Cabo Verde,Sierra Leone,visa-free,yes
+Cabo Verde,Somalia,visa before travel,no
+Cabo Verde,South Africa,visa on arrival,yes
+Cabo Verde,South Sudan,visa before travel,no
+Cabo Verde,Sudan,visa before travel,no
+Cabo Verde,São Tomé and Príncipe,visa on arrival,yes
+Cabo Verde,Tanzania,visa before travel,no
+Cabo Verde,The Gambia,visa-free,yes
+Cabo Verde,Togo,visa-free,yes
+Cabo Verde,Tunisia,visa before travel,no
+Cabo Verde,Uganda,visa before travel,no
+Cabo Verde,Zambia,visa before travel,yes
+Cabo Verde,Zimbabwe,visa before travel,yes
+Cameroon,Algeria,visa before travel,no
+Cameroon,Angola,visa before travel,yes
+Cameroon,Benin,visa before travel,yes
+Cameroon,Botswana,visa before travel,yes
+Cameroon,Burkina Faso,visa before travel,yes
+Cameroon,Burundi,visa before travel,no
+Cameroon,Cabo Verde,visa before travel,yes
+Cameroon,Central African Republic,visa-free,yes
+Cameroon,Chad,visa-free,yes
+Cameroon,Comoros,visa before travel,no
+Cameroon,Côte d’Ivoire,visa before travel,yes
+Cameroon,Democratic Republic of Congo,visa before travel,yes
+Cameroon,Djibouti,visa before travel,no
+Cameroon,Egypt,visa before travel,yes
+Cameroon,Equatorial Guinea,visa-free,yes
+Cameroon,Eritrea,visa before travel,no
+Cameroon,Eswatini,visa before travel,yes
+Cameroon,Ethiopia,visa before travel,yes
+Cameroon,Gabon,visa-free,yes
+Cameroon,Ghana,visa before travel,yes
+Cameroon,Guinea,visa before travel,yes
+Cameroon,Guinea-Bissau,visa before travel,yes
+Cameroon,Kenya,visa before travel,yes
+Cameroon,Lesotho,visa before travel,yes
+Cameroon,Liberia,visa before travel,yes
+Cameroon,Libya,visa before travel,no
+Cameroon,Madagascar,visa before travel,no
+Cameroon,Malawi,visa before travel,yes
+Cameroon,Mali,visa before travel,yes
+Cameroon,Mauritania,visa before travel,no
+Cameroon,Mauritius,visa before travel,no
+Cameroon,Morocco,visa before travel,yes
+Cameroon,Mozambique,visa before travel,yes
+Cameroon,Namibia,visa before travel,yes
+Cameroon,Niger,visa before travel,yes
+Cameroon,Nigeria,visa-free,yes
+Cameroon,Republic of the Congo,visa-free,yes
+Cameroon,Rwanda,visa before travel,yes
+Cameroon,Senegal,visa before travel,yes
+Cameroon,Seychelles,visa before travel,no
+Cameroon,Sierra Leone,visa before travel,yes
+Cameroon,Somalia,visa before travel,no
+Cameroon,South Africa,visa before travel,yes
+Cameroon,South Sudan,visa before travel,no
+Cameroon,Sudan,visa before travel,no
+Cameroon,São Tomé and Príncipe,visa before travel,yes
+Cameroon,Tanzania,visa before travel,no
+Cameroon,The Gambia,visa before travel,yes
+Cameroon,Togo,visa before travel,yes
+Cameroon,Tunisia,visa before travel,no
+Cameroon,Uganda,visa before travel,no
+Cameroon,Zambia,visa before travel,yes
+Cameroon,Zimbabwe,visa before travel,yes
+Central African Republic,Algeria,visa before travel,no
+Central African Republic,Angola,visa before travel,yes
+Central African Republic,Benin,visa-free,yes
+Central African Republic,Botswana,visa before travel,yes
+Central African Republic,Burkina Faso,visa-free,yes
+Central African Republic,Burundi,visa-free,no
+Central African Republic,Cabo Verde,visa before travel,yes
+Central African Republic,Cameroon,visa-free,yes
+Central African Republic,Chad,visa-free,yes
+Central African Republic,Comoros,visa before travel,no
+Central African Republic,Côte d’Ivoire,visa-free,yes
+Central African Republic,Democratic Republic of Congo,visa before travel,yes
+Central African Republic,Djibouti,visa before travel,no
+Central African Republic,Egypt,visa before travel,yes
+Central African Republic,Equatorial Guinea,visa-free,yes
+Central African Republic,Eritrea,visa before travel,no
+Central African Republic,Eswatini,visa before travel,yes
+Central African Republic,Ethiopia,visa before travel,yes
+Central African Republic,Gabon,visa-free,yes
+Central African Republic,Ghana,visa before travel,yes
+Central African Republic,Guinea,visa before travel,yes
+Central African Republic,Guinea-Bissau,visa before travel,yes
+Central African Republic,Kenya,visa before travel,yes
+Central African Republic,Lesotho,visa before travel,yes
+Central African Republic,Liberia,visa-free,yes
+Central African Republic,Libya,visa before travel,no
+Central African Republic,Madagascar,visa before travel,no
+Central African Republic,Malawi,visa before travel,yes
+Central African Republic,Mali,visa before travel,yes
+Central African Republic,Mauritania,visa before travel,no
+Central African Republic,Mauritius,visa before travel,no
+Central African Republic,Morocco,visa before travel,yes
+Central African Republic,Mozambique,visa before travel,yes
+Central African Republic,Namibia,visa before travel,yes
+Central African Republic,Niger,visa-free,yes
+Central African Republic,Nigeria,visa before travel,yes
+Central African Republic,Republic of the Congo,visa-free,yes
+Central African Republic,Rwanda,visa-free,yes
+Central African Republic,Senegal,visa-free,yes
+Central African Republic,Seychelles,visa before travel,no
+Central African Republic,Sierra Leone,visa before travel,yes
+Central African Republic,Somalia,visa before travel,no
+Central African Republic,South Africa,visa before travel,yes
+Central African Republic,South Sudan,visa before travel,no
+Central African Republic,Sudan,visa before travel,no
+Central African Republic,São Tomé and Príncipe,visa before travel,yes
+Central African Republic,Tanzania,visa before travel,no
+Central African Republic,The Gambia,visa before travel,yes
+Central African Republic,Togo,visa before travel,yes
+Central African Republic,Tunisia,visa before travel,no
+Central African Republic,Uganda,visa before travel,no
+Central African Republic,Zambia,visa before travel,yes
+Central African Republic,Zimbabwe,visa before travel,yes
+Chad,Algeria,visa before travel,no
+Chad,Angola,visa before travel,yes
+Chad,Benin,visa-free,yes
+Chad,Botswana,visa before travel,yes
+Chad,Burkina Faso,visa-free,yes
+Chad,Burundi,visa before travel,no
+Chad,Cabo Verde,visa before travel,yes
+Chad,Cameroon,visa-free,yes
+Chad,Central African Republic,visa-free,yes
+Chad,Comoros,visa before travel,no
+Chad,Côte d’Ivoire,visa-free,yes
+Chad,Democratic Republic of Congo,visa before travel,yes
+Chad,Djibouti,visa before travel,no
+Chad,Egypt,visa before travel,yes
+Chad,Equatorial Guinea,visa-free,yes
+Chad,Eritrea,visa before travel,no
+Chad,Eswatini,visa before travel,yes
+Chad,Ethiopia,visa before travel,yes
+Chad,Gabon,visa-free,yes
+Chad,Ghana,visa before travel,yes
+Chad,Guinea,visa before travel,yes
+Chad,Guinea-Bissau,visa before travel,yes
+Chad,Kenya,visa before travel,yes
+Chad,Lesotho,visa before travel,yes
+Chad,Liberia,visa before travel,yes
+Chad,Libya,visa before travel,no
+Chad,Madagascar,visa before travel,no
+Chad,Malawi,visa before travel,yes
+Chad,Mali,visa-free,yes
+Chad,Mauritania,visa-free,no
+Chad,Mauritius,visa before travel,no
+Chad,Morocco,visa before travel,yes
+Chad,Mozambique,visa before travel,yes
+Chad,Namibia,visa before travel,yes
+Chad,Niger,visa-free,yes
+Chad,Nigeria,visa-free,yes
+Chad,Republic of the Congo,visa-free,yes
+Chad,Rwanda,visa-free,yes
+Chad,Senegal,visa-free,yes
+Chad,Seychelles,visa before travel,no
+Chad,Sierra Leone,visa before travel,yes
+Chad,Somalia,visa before travel,no
+Chad,South Africa,visa before travel,yes
+Chad,South Sudan,visa before travel,no
+Chad,Sudan,visa before travel,no
+Chad,São Tomé and Príncipe,visa before travel,yes
+Chad,Tanzania,visa before travel,no
+Chad,The Gambia,visa before travel,yes
+Chad,Togo,visa-free,yes
+Chad,Tunisia,visa before travel,no
+Chad,Uganda,visa before travel,no
+Chad,Zambia,visa before travel,yes
+Chad,Zimbabwe,visa before travel,yes
+Comoros,Algeria,visa on arrival,no
+Comoros,Angola,visa on arrival,no
+Comoros,Benin,visa on arrival,no
+Comoros,Botswana,visa on arrival,no
+Comoros,Burkina Faso,visa on arrival,no
+Comoros,Burundi,visa on arrival,no
+Comoros,Cabo Verde,visa on arrival,no
+Comoros,Cameroon,visa on arrival,no
+Comoros,Central African Republic,visa on arrival,no
+Comoros,Chad,visa on arrival,no
+Comoros,Côte d’Ivoire,visa on arrival,no
+Comoros,Democratic Republic of Congo,visa on arrival,no
+Comoros,Djibouti,visa on arrival,no
+Comoros,Egypt,visa on arrival,no
+Comoros,Equatorial Guinea,visa on arrival,no
+Comoros,Eritrea,visa on arrival,no
+Comoros,Eswatini,visa on arrival,no
+Comoros,Ethiopia,visa on arrival,no
+Comoros,Gabon,visa on arrival,no
+Comoros,Ghana,visa on arrival,no
+Comoros,Guinea,visa on arrival,no
+Comoros,Guinea-Bissau,visa on arrival,no
+Comoros,Kenya,visa on arrival,no
+Comoros,Lesotho,visa on arrival,no
+Comoros,Liberia,visa on arrival,no
+Comoros,Libya,visa on arrival,no
+Comoros,Madagascar,visa on arrival,no
+Comoros,Malawi,visa on arrival,no
+Comoros,Mali,visa on arrival,no
+Comoros,Mauritania,visa on arrival,no
+Comoros,Mauritius,visa on arrival,no
+Comoros,Morocco,visa on arrival,no
+Comoros,Mozambique,visa on arrival,no
+Comoros,Namibia,visa on arrival,no
+Comoros,Niger,visa on arrival,no
+Comoros,Nigeria,visa on arrival,no
+Comoros,Republic of the Congo,visa on arrival,no
+Comoros,Rwanda,visa on arrival,no
+Comoros,Senegal,visa on arrival,no
+Comoros,Seychelles,visa on arrival,no
+Comoros,Sierra Leone,visa on arrival,no
+Comoros,Somalia,visa before travel,no
+Comoros,South Africa,visa on arrival,no
+Comoros,South Sudan,visa on arrival,no
+Comoros,Sudan,visa on arrival,no
+Comoros,São Tomé and Príncipe,visa on arrival,no
+Comoros,Tanzania,visa on arrival,no
+Comoros,The Gambia,visa on arrival,no
+Comoros,Togo,visa on arrival,no
+Comoros,Tunisia,visa on arrival,no
+Comoros,Uganda,visa on arrival,no
+Comoros,Zambia,visa on arrival,no
+Comoros,Zimbabwe,visa on arrival,no
+Côte d’Ivoire,Algeria,visa before travel,no
+Côte d’Ivoire,Angola,visa before travel,yes
+Côte d’Ivoire,Benin,visa-free,yes
+Côte d’Ivoire,Botswana,visa before travel,yes
+Côte d’Ivoire,Burkina Faso,visa-free,yes
+Côte d’Ivoire,Burundi,visa before travel,no
+Côte d’Ivoire,Cabo Verde,visa-free,yes
+Côte d’Ivoire,Cameroon,visa before travel,yes
+Côte d’Ivoire,Central African Republic,visa-free,yes
+Côte d’Ivoire,Chad,visa-free,yes
+Côte d’Ivoire,Comoros,visa before travel,no
+Côte d’Ivoire,Democratic Republic of Congo,visa before travel,yes
+Côte d’Ivoire,Djibouti,visa before travel,no
+Côte d’Ivoire,Egypt,visa before travel,yes
+Côte d’Ivoire,Equatorial Guinea,visa before travel,yes
+Côte d’Ivoire,Eritrea,visa before travel,no
+Côte d’Ivoire,Eswatini,visa before travel,yes
+Côte d’Ivoire,Ethiopia,visa before travel,yes
+Côte d’Ivoire,Gabon,visa before travel,yes
+Côte d’Ivoire,Ghana,visa-free,yes
+Côte d’Ivoire,Guinea,visa-free,yes
+Côte d’Ivoire,Guinea-Bissau,visa-free,yes
+Côte d’Ivoire,Kenya,visa before travel,yes
+Côte d’Ivoire,Lesotho,visa before travel,yes
+Côte d’Ivoire,Liberia,visa-free,yes
+Côte d’Ivoire,Libya,visa before travel,no
+Côte d’Ivoire,Madagascar,visa before travel,no
+Côte d’Ivoire,Malawi,visa before travel,yes
+Côte d’Ivoire,Mali,visa-free,yes
+Côte d’Ivoire,Mauritania,visa-free,no
+Côte d’Ivoire,Mauritius,visa before travel,no
+Côte d’Ivoire,Morocco,visa-free,yes
+Côte d’Ivoire,Mozambique,visa before travel,yes
+Côte d’Ivoire,Namibia,visa before travel,yes
+Côte d’Ivoire,Niger,visa-free,yes
+Côte d’Ivoire,Nigeria,visa-free,yes
+Côte d’Ivoire,Republic of the Congo,visa-free,yes
+Côte d’Ivoire,Rwanda,visa-free,yes
+Côte d’Ivoire,Senegal,visa-free,yes
+Côte d’Ivoire,Seychelles,visa-free,no
+Côte d’Ivoire,Sierra Leone,visa-free,yes
+Côte d’Ivoire,Somalia,visa before travel,no
+Côte d’Ivoire,South Africa,visa before travel,yes
+Côte d’Ivoire,South Sudan,visa before travel,no
+Côte d’Ivoire,Sudan,visa before travel,no
+Côte d’Ivoire,São Tomé and Príncipe,visa before travel,yes
+Côte d’Ivoire,Tanzania,visa before travel,no
+Côte d’Ivoire,The Gambia,visa-free,yes
+Côte d’Ivoire,Togo,visa-free,yes
+Côte d’Ivoire,Tunisia,visa-free,no
+Côte d’Ivoire,Uganda,visa before travel,no
+Côte d’Ivoire,Zambia,visa before travel,yes
+Côte d’Ivoire,Zimbabwe,visa before travel,yes
+Democratic Republic of Congo,Algeria,visa before travel,no
+Democratic Republic of Congo,Angola,visa before travel,yes
+Democratic Republic of Congo,Benin,visa before travel,yes
+Democratic Republic of Congo,Botswana,visa before travel,yes
+Democratic Republic of Congo,Burkina Faso,visa before travel,yes
+Democratic Republic of Congo,Burundi,visa-free,no
+Democratic Republic of Congo,Cabo Verde,visa before travel,yes
+Democratic Republic of Congo,Cameroon,visa before travel,yes
+Democratic Republic of Congo,Central African Republic,visa before travel,yes
+Democratic Republic of Congo,Chad,visa before travel,yes
+Democratic Republic of Congo,Comoros,visa before travel,no
+Democratic Republic of Congo,Côte d’Ivoire,visa before travel,yes
+Democratic Republic of Congo,Djibouti,visa before travel,no
+Democratic Republic of Congo,Egypt,visa before travel,yes
+Democratic Republic of Congo,Equatorial Guinea,visa before travel,yes
+Democratic Republic of Congo,Eritrea,visa before travel,no
+Democratic Republic of Congo,Eswatini,visa before travel,yes
+Democratic Republic of Congo,Ethiopia,visa before travel,yes
+Democratic Republic of Congo,Gabon,visa before travel,yes
+Democratic Republic of Congo,Ghana,visa before travel,yes
+Democratic Republic of Congo,Guinea,visa before travel,yes
+Democratic Republic of Congo,Guinea-Bissau,visa before travel,yes
+Democratic Republic of Congo,Kenya,visa on arrival,yes
+Democratic Republic of Congo,Lesotho,visa before travel,yes
+Democratic Republic of Congo,Liberia,visa before travel,yes
+Democratic Republic of Congo,Libya,visa before travel,no
+Democratic Republic of Congo,Madagascar,visa before travel,no
+Democratic Republic of Congo,Malawi,visa before travel,yes
+Democratic Republic of Congo,Mali,visa before travel,yes
+Democratic Republic of Congo,Mauritania,visa before travel,no
+Democratic Republic of Congo,Mauritius,visa on arrival,no
+Democratic Republic of Congo,Morocco,visa before travel,yes
+Democratic Republic of Congo,Mozambique,visa before travel,yes
+Democratic Republic of Congo,Namibia,visa before travel,yes
+Democratic Republic of Congo,Niger,visa before travel,yes
+Democratic Republic of Congo,Nigeria,visa before travel,yes
+Democratic Republic of Congo,Republic of the Congo,visa-free,yes
+Democratic Republic of Congo,Rwanda,visa-free,yes
+Democratic Republic of Congo,Senegal,visa-free,yes
+Democratic Republic of Congo,Seychelles,visa before travel,no
+Democratic Republic of Congo,Sierra Leone,visa before travel,yes
+Democratic Republic of Congo,Somalia,visa before travel,no
+Democratic Republic of Congo,South Africa,visa before travel,yes
+Democratic Republic of Congo,South Sudan,visa before travel,no
+Democratic Republic of Congo,Sudan,visa before travel,no
+Democratic Republic of Congo,São Tomé and Príncipe,visa before travel,yes
+Democratic Republic of Congo,Tanzania,visa-free,no
+Democratic Republic of Congo,The Gambia,visa before travel,yes
+Democratic Republic of Congo,Togo,visa before travel,yes
+Democratic Republic of Congo,Tunisia,visa before travel,no
+Democratic Republic of Congo,Uganda,visa-free,no
+Democratic Republic of Congo,Zambia,visa before travel,yes
+Democratic Republic of Congo,Zimbabwe,visa-free,yes
+Djibouti,Algeria,visa on arrival,no
+Djibouti,Angola,visa on arrival,no
+Djibouti,Benin,visa on arrival,no
+Djibouti,Botswana,visa on arrival,no
+Djibouti,Burkina Faso,visa on arrival,no
+Djibouti,Burundi,visa on arrival,no
+Djibouti,Cabo Verde,visa on arrival,no
+Djibouti,Cameroon,visa on arrival,no
+Djibouti,Central African Republic,visa on arrival,no
+Djibouti,Chad,visa on arrival,no
+Djibouti,Comoros,visa on arrival,no
+Djibouti,Côte d’Ivoire,visa on arrival,no
+Djibouti,Democratic Republic of Congo,visa on arrival,no
+Djibouti,Egypt,visa on arrival,no
+Djibouti,Equatorial Guinea,visa on arrival,no
+Djibouti,Eritrea,visa on arrival,no
+Djibouti,Eswatini,visa on arrival,no
+Djibouti,Ethiopia,visa on arrival,no
+Djibouti,Gabon,visa on arrival,no
+Djibouti,Ghana,visa on arrival,no
+Djibouti,Guinea,visa on arrival,no
+Djibouti,Guinea-Bissau,visa on arrival,no
+Djibouti,Kenya,visa on arrival,no
+Djibouti,Lesotho,visa on arrival,no
+Djibouti,Liberia,visa on arrival,no
+Djibouti,Libya,visa on arrival,no
+Djibouti,Madagascar,visa on arrival,no
+Djibouti,Malawi,visa on arrival,no
+Djibouti,Mali,visa on arrival,no
+Djibouti,Mauritania,visa on arrival,no
+Djibouti,Mauritius,visa on arrival,no
+Djibouti,Morocco,visa on arrival,no
+Djibouti,Mozambique,visa on arrival,no
+Djibouti,Namibia,visa on arrival,no
+Djibouti,Niger,visa on arrival,no
+Djibouti,Nigeria,visa on arrival,no
+Djibouti,Republic of the Congo,visa on arrival,no
+Djibouti,Rwanda,visa on arrival,no
+Djibouti,Senegal,visa on arrival,no
+Djibouti,Seychelles,visa on arrival,no
+Djibouti,Sierra Leone,visa on arrival,no
+Djibouti,Somalia,visa on arrival,no
+Djibouti,South Africa,visa on arrival,no
+Djibouti,South Sudan,visa on arrival,no
+Djibouti,Sudan,visa on arrival,no
+Djibouti,São Tomé and Príncipe,visa on arrival,no
+Djibouti,Tanzania,visa on arrival,no
+Djibouti,The Gambia,visa on arrival,no
+Djibouti,Togo,visa on arrival,no
+Djibouti,Tunisia,visa on arrival,no
+Djibouti,Uganda,visa on arrival,no
+Djibouti,Zambia,visa on arrival,no
+Djibouti,Zimbabwe,visa on arrival,no
+Egypt,Algeria,visa before travel,no
+Egypt,Angola,visa before travel,yes
+Egypt,Benin,visa before travel,yes
+Egypt,Botswana,visa before travel,yes
+Egypt,Burkina Faso,visa before travel,yes
+Egypt,Burundi,visa before travel,no
+Egypt,Cabo Verde,visa before travel,yes
+Egypt,Cameroon,visa before travel,yes
+Egypt,Central African Republic,visa before travel,yes
+Egypt,Chad,visa before travel,yes
+Egypt,Comoros,visa before travel,no
+Egypt,Côte d’Ivoire,visa before travel,yes
+Egypt,Democratic Republic of Congo,visa before travel,yes
+Egypt,Djibouti,visa before travel,no
+Egypt,Equatorial Guinea,visa before travel,yes
+Egypt,Eritrea,visa before travel,no
+Egypt,Eswatini,visa before travel,yes
+Egypt,Ethiopia,visa before travel,yes
+Egypt,Gabon,visa before travel,yes
+Egypt,Ghana,visa before travel,yes
+Egypt,Guinea,visa on arrival,yes
+Egypt,Guinea-Bissau,visa before travel,yes
+Egypt,Kenya,visa before travel,yes
+Egypt,Lesotho,visa before travel,yes
+Egypt,Liberia,visa before travel,yes
+Egypt,Libya,visa-free,no
+Egypt,Madagascar,visa before travel,no
+Egypt,Malawi,visa before travel,yes
+Egypt,Mali,visa before travel,yes
+Egypt,Mauritania,visa before travel,no
+Egypt,Mauritius,visa before travel,no
+Egypt,Morocco,visa before travel,yes
+Egypt,Mozambique,visa before travel,yes
+Egypt,Namibia,visa before travel,yes
+Egypt,Niger,visa before travel,yes
+Egypt,Nigeria,visa before travel,yes
+Egypt,Republic of the Congo,visa before travel,yes
+Egypt,Rwanda,visa before travel,yes
+Egypt,Senegal,visa before travel,yes
+Egypt,Seychelles,visa before travel,no
+Egypt,Sierra Leone,visa before travel,yes
+Egypt,Somalia,visa before travel,no
+Egypt,South Africa,visa on arrival,yes
+Egypt,South Sudan,visa on arrival,no
+Egypt,Sudan,visa before travel,no
+Egypt,São Tomé and Príncipe,visa on arrival,yes
+Egypt,Tanzania,visa before travel,no
+Egypt,The Gambia,visa before travel,yes
+Egypt,Togo,visa before travel,yes
+Egypt,Tunisia,visa before travel,no
+Egypt,Uganda,visa before travel,no
+Egypt,Zambia,visa before travel,yes
+Egypt,Zimbabwe,visa before travel,yes
+Equatorial Guinea,Algeria,visa before travel,no
+Equatorial Guinea,Angola,visa before travel,yes
+Equatorial Guinea,Benin,visa before travel,yes
+Equatorial Guinea,Botswana,visa before travel,yes
+Equatorial Guinea,Burkina Faso,visa before travel,yes
+Equatorial Guinea,Burundi,visa before travel,no
+Equatorial Guinea,Cabo Verde,visa before travel,yes
+Equatorial Guinea,Cameroon,visa-free,yes
+Equatorial Guinea,Central African Republic,visa-free,yes
+Equatorial Guinea,Chad,visa-free,yes
+Equatorial Guinea,Comoros,visa before travel,no
+Equatorial Guinea,Côte d’Ivoire,visa before travel,yes
+Equatorial Guinea,Democratic Republic of Congo,visa before travel,yes
+Equatorial Guinea,Djibouti,visa before travel,no
+Equatorial Guinea,Egypt,visa before travel,yes
+Equatorial Guinea,Eritrea,visa before travel,no
+Equatorial Guinea,Eswatini,visa before travel,yes
+Equatorial Guinea,Ethiopia,visa before travel,yes
+Equatorial Guinea,Gabon,visa-free,yes
+Equatorial Guinea,Ghana,visa before travel,yes
+Equatorial Guinea,Guinea,visa before travel,yes
+Equatorial Guinea,Guinea-Bissau,visa before travel,yes
+Equatorial Guinea,Kenya,visa before travel,yes
+Equatorial Guinea,Lesotho,visa before travel,yes
+Equatorial Guinea,Liberia,visa before travel,yes
+Equatorial Guinea,Libya,visa before travel,no
+Equatorial Guinea,Madagascar,visa before travel,no
+Equatorial Guinea,Malawi,visa before travel,yes
+Equatorial Guinea,Mali,visa before travel,yes
+Equatorial Guinea,Mauritania,visa before travel,no
+Equatorial Guinea,Mauritius,visa before travel,no
+Equatorial Guinea,Morocco,visa before travel,yes
+Equatorial Guinea,Mozambique,visa before travel,yes
+Equatorial Guinea,Namibia,visa before travel,yes
+Equatorial Guinea,Niger,visa before travel,yes
+Equatorial Guinea,Nigeria,visa before travel,yes
+Equatorial Guinea,Republic of the Congo,visa-free,yes
+Equatorial Guinea,Rwanda,visa before travel,yes
+Equatorial Guinea,Senegal,visa before travel,yes
+Equatorial Guinea,Seychelles,visa before travel,no
+Equatorial Guinea,Sierra Leone,visa before travel,yes
+Equatorial Guinea,Somalia,visa before travel,no
+Equatorial Guinea,South Africa,visa before travel,yes
+Equatorial Guinea,South Sudan,visa before travel,no
+Equatorial Guinea,Sudan,visa before travel,no
+Equatorial Guinea,São Tomé and Príncipe,visa before travel,yes
+Equatorial Guinea,Tanzania,visa before travel,no
+Equatorial Guinea,The Gambia,visa before travel,yes
+Equatorial Guinea,Togo,visa before travel,yes
+Equatorial Guinea,Tunisia,visa-free,no
+Equatorial Guinea,Uganda,visa before travel,no
+Equatorial Guinea,Zambia,visa before travel,yes
+Equatorial Guinea,Zimbabwe,visa before travel,yes
+Eritrea,Algeria,visa before travel,no
+Eritrea,Angola,visa before travel,no
+Eritrea,Benin,visa before travel,no
+Eritrea,Botswana,visa before travel,no
+Eritrea,Burkina Faso,visa before travel,no
+Eritrea,Burundi,visa before travel,no
+Eritrea,Cabo Verde,visa before travel,no
+Eritrea,Cameroon,visa before travel,no
+Eritrea,Central African Republic,visa before travel,no
+Eritrea,Chad,visa before travel,no
+Eritrea,Comoros,visa before travel,no
+Eritrea,Côte d’Ivoire,visa before travel,no
+Eritrea,Democratic Republic of Congo,visa before travel,no
+Eritrea,Djibouti,visa before travel,no
+Eritrea,Egypt,visa before travel,no
+Eritrea,Equatorial Guinea,visa before travel,no
+Eritrea,Eswatini,visa before travel,no
+Eritrea,Ethiopia,visa on arrival,no
+Eritrea,Gabon,visa before travel,no
+Eritrea,Ghana,visa before travel,no
+Eritrea,Guinea,visa before travel,no
+Eritrea,Guinea-Bissau,visa before travel,no
+Eritrea,Kenya,visa-free,no
+Eritrea,Lesotho,visa before travel,no
+Eritrea,Liberia,visa before travel,no
+Eritrea,Libya,visa before travel,no
+Eritrea,Madagascar,visa before travel,no
+Eritrea,Malawi,visa before travel,no
+Eritrea,Mali,visa before travel,no
+Eritrea,Mauritania,visa before travel,no
+Eritrea,Mauritius,visa before travel,no
+Eritrea,Morocco,visa before travel,no
+Eritrea,Mozambique,visa before travel,no
+Eritrea,Namibia,visa before travel,no
+Eritrea,Niger,visa before travel,no
+Eritrea,Nigeria,visa before travel,no
+Eritrea,Republic of the Congo,visa before travel,no
+Eritrea,Rwanda,visa before travel,no
+Eritrea,Senegal,visa before travel,no
+Eritrea,Seychelles,visa before travel,no
+Eritrea,Sierra Leone,visa before travel,no
+Eritrea,Somalia,visa before travel,no
+Eritrea,South Africa,visa before travel,no
+Eritrea,South Sudan,visa before travel,no
+Eritrea,Sudan,visa on arrival,no
+Eritrea,São Tomé and Príncipe,visa before travel,no
+Eritrea,Tanzania,visa before travel,no
+Eritrea,The Gambia,visa before travel,no
+Eritrea,Togo,visa before travel,no
+Eritrea,Tunisia,visa before travel,no
+Eritrea,Uganda,visa-free,no
+Eritrea,Zambia,visa before travel,no
+Eritrea,Zimbabwe,visa before travel,no
+Eswatini,Algeria,visa before travel,no
+Eswatini,Angola,visa-free,yes
+Eswatini,Benin,visa before travel,yes
+Eswatini,Botswana,visa-free,yes
+Eswatini,Burkina Faso,visa before travel,yes
+Eswatini,Burundi,visa before travel,no
+Eswatini,Cabo Verde,visa before travel,yes
+Eswatini,Cameroon,visa before travel,yes
+Eswatini,Central African Republic,visa before travel,yes
+Eswatini,Chad,visa before travel,yes
+Eswatini,Comoros,visa before travel,no
+Eswatini,Côte d’Ivoire,visa before travel,yes
+Eswatini,Democratic Republic of Congo,visa before travel,yes
+Eswatini,Djibouti,visa before travel,no
+Eswatini,Egypt,visa before travel,yes
+Eswatini,Equatorial Guinea,visa before travel,yes
+Eswatini,Eritrea,visa before travel,no
+Eswatini,Ethiopia,visa before travel,yes
+Eswatini,Gabon,visa before travel,yes
+Eswatini,Ghana,visa-free,yes
+Eswatini,Guinea,visa before travel,yes
+Eswatini,Guinea-Bissau,visa before travel,yes
+Eswatini,Kenya,visa-free,yes
+Eswatini,Lesotho,visa-free,yes
+Eswatini,Liberia,visa before travel,yes
+Eswatini,Libya,visa before travel,no
+Eswatini,Madagascar,visa-free,no
+Eswatini,Malawi,visa-free,yes
+Eswatini,Mali,visa before travel,yes
+Eswatini,Mauritania,visa before travel,no
+Eswatini,Mauritius,visa-free,no
+Eswatini,Morocco,visa before travel,yes
+Eswatini,Mozambique,visa-free,yes
+Eswatini,Namibia,visa-free,yes
+Eswatini,Niger,visa before travel,yes
+Eswatini,Nigeria,visa before travel,yes
+Eswatini,Republic of the Congo,visa before travel,yes
+Eswatini,Rwanda,visa before travel,yes
+Eswatini,Senegal,visa before travel,yes
+Eswatini,Seychelles,visa-free,no
+Eswatini,Sierra Leone,visa-free,yes
+Eswatini,Somalia,visa before travel,no
+Eswatini,South Africa,visa-free,yes
+Eswatini,South Sudan,visa before travel,no
+Eswatini,Sudan,visa before travel,no
+Eswatini,São Tomé and Príncipe,visa before travel,yes
+Eswatini,Tanzania,visa-free,no
+Eswatini,The Gambia,visa-free,yes
+Eswatini,Togo,visa before travel,yes
+Eswatini,Tunisia,visa before travel,no
+Eswatini,Uganda,visa-free,no
+Eswatini,Zambia,visa-free,yes
+Eswatini,Zimbabwe,visa-free,yes
+Ethiopia,Algeria,visa on arrival,no
+Ethiopia,Angola,visa on arrival,yes
+Ethiopia,Benin,visa on arrival,yes
+Ethiopia,Botswana,visa on arrival,yes
+Ethiopia,Burkina Faso,visa on arrival,yes
+Ethiopia,Burundi,visa on arrival,no
+Ethiopia,Cabo Verde,visa on arrival,yes
+Ethiopia,Cameroon,visa on arrival,yes
+Ethiopia,Central African Republic,visa on arrival,yes
+Ethiopia,Chad,visa on arrival,yes
+Ethiopia,Comoros,visa on arrival,no
+Ethiopia,Côte d’Ivoire,visa on arrival,yes
+Ethiopia,Democratic Republic of Congo,visa on arrival,yes
+Ethiopia,Djibouti,visa-free,no
+Ethiopia,Egypt,visa before travel,yes
+Ethiopia,Equatorial Guinea,visa on arrival,yes
+Ethiopia,Eritrea,visa on arrival,no
+Ethiopia,Eswatini,visa on arrival,yes
+Ethiopia,Gabon,visa on arrival,yes
+Ethiopia,Ghana,visa on arrival,yes
+Ethiopia,Guinea,visa on arrival,yes
+Ethiopia,Guinea-Bissau,visa on arrival,yes
+Ethiopia,Kenya,visa-free,yes
+Ethiopia,Lesotho,visa on arrival,yes
+Ethiopia,Liberia,visa on arrival,yes
+Ethiopia,Libya,visa before travel,no
+Ethiopia,Madagascar,visa on arrival,no
+Ethiopia,Malawi,visa on arrival,yes
+Ethiopia,Mali,visa on arrival,yes
+Ethiopia,Mauritania,visa on arrival,no
+Ethiopia,Mauritius,visa on arrival,no
+Ethiopia,Morocco,visa on arrival,yes
+Ethiopia,Mozambique,visa on arrival,yes
+Ethiopia,Namibia,visa on arrival,yes
+Ethiopia,Niger,visa on arrival,yes
+Ethiopia,Nigeria,visa on arrival,yes
+Ethiopia,Republic of the Congo,visa on arrival,yes
+Ethiopia,Rwanda,visa on arrival,yes
+Ethiopia,Senegal,visa on arrival,yes
+Ethiopia,Seychelles,visa on arrival,no
+Ethiopia,Sierra Leone,visa on arrival,yes
+Ethiopia,Somalia,visa on arrival,no
+Ethiopia,South Africa,visa on arrival,yes
+Ethiopia,South Sudan,visa on arrival,no
+Ethiopia,Sudan,visa before travel,no
+Ethiopia,São Tomé and Príncipe,visa on arrival,yes
+Ethiopia,Tanzania,visa on arrival,no
+Ethiopia,The Gambia,visa on arrival,yes
+Ethiopia,Togo,visa on arrival,yes
+Ethiopia,Tunisia,visa on arrival,no
+Ethiopia,Uganda,visa on arrival,no
+Ethiopia,Zambia,visa on arrival,yes
+Ethiopia,Zimbabwe,visa on arrival,yes
+Gabon,Algeria,visa before travel,no
+Gabon,Angola,visa before travel,yes
+Gabon,Benin,visa before travel,yes
+Gabon,Botswana,visa before travel,yes
+Gabon,Burkina Faso,visa before travel,yes
+Gabon,Burundi,visa before travel,no
+Gabon,Cabo Verde,visa before travel,yes
+Gabon,Cameroon,visa-free,yes
+Gabon,Central African Republic,visa-free,yes
+Gabon,Chad,visa-free,yes
+Gabon,Comoros,visa before travel,no
+Gabon,Côte d’Ivoire,visa before travel,yes
+Gabon,Democratic Republic of Congo,visa before travel,yes
+Gabon,Djibouti,visa before travel,no
+Gabon,Egypt,visa before travel,yes
+Gabon,Equatorial Guinea,visa-free,yes
+Gabon,Eritrea,visa before travel,no
+Gabon,Eswatini,visa before travel,yes
+Gabon,Ethiopia,visa before travel,yes
+Gabon,Ghana,visa before travel,yes
+Gabon,Guinea,visa before travel,yes
+Gabon,Guinea-Bissau,visa before travel,yes
+Gabon,Kenya,visa before travel,yes
+Gabon,Lesotho,visa before travel,yes
+Gabon,Liberia,visa before travel,yes
+Gabon,Libya,visa before travel,no
+Gabon,Madagascar,visa before travel,no
+Gabon,Malawi,visa before travel,yes
+Gabon,Mali,visa before travel,yes
+Gabon,Mauritania,visa before travel,no
+Gabon,Mauritius,visa-free,no
+Gabon,Morocco,visa-free,yes
+Gabon,Mozambique,visa before travel,yes
+Gabon,Namibia,visa before travel,yes
+Gabon,Niger,visa before travel,yes
+Gabon,Nigeria,visa before travel,yes
+Gabon,Republic of the Congo,visa-free,yes
+Gabon,Rwanda,visa before travel,yes
+Gabon,Senegal,visa before travel,yes
+Gabon,Seychelles,visa before travel,no
+Gabon,Sierra Leone,visa before travel,yes
+Gabon,Somalia,visa before travel,no
+Gabon,South Africa,visa-free,yes
+Gabon,South Sudan,visa before travel,no
+Gabon,Sudan,visa before travel,no
+Gabon,São Tomé and Príncipe,visa before travel,yes
+Gabon,Tanzania,visa before travel,no
+Gabon,The Gambia,visa before travel,yes
+Gabon,Togo,visa before travel,yes
+Gabon,Tunisia,visa-free,no
+Gabon,Uganda,visa before travel,no
+Gabon,Zambia,visa before travel,yes
+Gabon,Zimbabwe,visa before travel,yes
+Ghana,Algeria,visa on arrival,no
+Ghana,Angola,visa on arrival,yes
+Ghana,Benin,visa-free,yes
+Ghana,Botswana,visa before travel,yes
+Ghana,Burkina Faso,visa-free,yes
+Ghana,Burundi,visa on arrival,no
+Ghana,Cabo Verde,visa-free,yes
+Ghana,Cameroon,visa on arrival,yes
+Ghana,Central African Republic,visa on arrival,yes
+Ghana,Chad,visa on arrival,yes
+Ghana,Comoros,visa on arrival,no
+Ghana,Côte d’Ivoire,visa-free,yes
+Ghana,Democratic Republic of Congo,visa on arrival,yes
+Ghana,Djibouti,visa on arrival,no
+Ghana,Egypt,visa on arrival,yes
+Ghana,Equatorial Guinea,visa on arrival,yes
+Ghana,Eritrea,visa on arrival,no
+Ghana,Eswatini,visa-free,yes
+Ghana,Ethiopia,visa on arrival,yes
+Ghana,Gabon,visa on arrival,yes
+Ghana,Guinea,visa-free,yes
+Ghana,Guinea-Bissau,visa-free,yes
+Ghana,Kenya,visa-free,yes
+Ghana,Lesotho,visa-free,yes
+Ghana,Liberia,visa-free,yes
+Ghana,Libya,visa on arrival,no
+Ghana,Madagascar,visa on arrival,no
+Ghana,Malawi,visa-free,yes
+Ghana,Mali,visa-free,yes
+Ghana,Mauritania,visa on arrival,no
+Ghana,Mauritius,visa-free,no
+Ghana,Morocco,visa-free,yes
+Ghana,Mozambique,visa-free,yes
+Ghana,Namibia,visa before travel,yes
+Ghana,Niger,visa-free,yes
+Ghana,Nigeria,visa-free,yes
+Ghana,Republic of the Congo,visa on arrival,yes
+Ghana,Rwanda,visa-free,yes
+Ghana,Senegal,visa-free,yes
+Ghana,Seychelles,visa-free,no
+Ghana,Sierra Leone,visa-free,yes
+Ghana,Somalia,visa on arrival,no
+Ghana,South Africa,visa-free,yes
+Ghana,South Sudan,visa on arrival,no
+Ghana,Sudan,visa on arrival,no
+Ghana,São Tomé and Príncipe,visa-free,yes
+Ghana,Tanzania,visa-free,no
+Ghana,The Gambia,visa-free,yes
+Ghana,Togo,visa-free,yes
+Ghana,Tunisia,visa on arrival,no
+Ghana,Uganda,visa-free,no
+Ghana,Zambia,visa-free,yes
+Ghana,Zimbabwe,visa-free,yes
+Guinea,Algeria,visa-free,no
+Guinea,Angola,visa before travel,yes
+Guinea,Benin,visa-free,yes
+Guinea,Botswana,visa before travel,yes
+Guinea,Burkina Faso,visa-free,yes
+Guinea,Burundi,visa before travel,no
+Guinea,Cabo Verde,visa-free,yes
+Guinea,Cameroon,visa before travel,yes
+Guinea,Central African Republic,visa before travel,yes
+Guinea,Chad,visa before travel,yes
+Guinea,Comoros,visa before travel,no
+Guinea,Côte d’Ivoire,visa-free,yes
+Guinea,Democratic Republic of Congo,visa before travel,yes
+Guinea,Djibouti,visa before travel,no
+Guinea,Egypt,visa-free,yes
+Guinea,Equatorial Guinea,visa before travel,yes
+Guinea,Eritrea,visa before travel,no
+Guinea,Eswatini,visa before travel,yes
+Guinea,Ethiopia,visa before travel,yes
+Guinea,Gabon,visa before travel,yes
+Guinea,Ghana,visa-free,yes
+Guinea,Guinea-Bissau,visa-free,yes
+Guinea,Kenya,visa before travel,yes
+Guinea,Lesotho,visa before travel,yes
+Guinea,Liberia,visa-free,yes
+Guinea,Libya,visa before travel,no
+Guinea,Madagascar,visa before travel,no
+Guinea,Malawi,visa before travel,yes
+Guinea,Mali,visa-free,yes
+Guinea,Mauritania,visa before travel,no
+Guinea,Mauritius,visa before travel,no
+Guinea,Morocco,visa-free,yes
+Guinea,Mozambique,visa before travel,yes
+Guinea,Namibia,visa-free,yes
+Guinea,Niger,visa-free,yes
+Guinea,Nigeria,visa-free,yes
+Guinea,Republic of the Congo,visa before travel,yes
+Guinea,Rwanda,visa-free,yes
+Guinea,Senegal,visa-free,yes
+Guinea,Seychelles,visa before travel,no
+Guinea,Sierra Leone,visa-free,yes
+Guinea,Somalia,visa before travel,no
+Guinea,South Africa,visa before travel,yes
+Guinea,South Sudan,visa before travel,no
+Guinea,Sudan,visa before travel,no
+Guinea,São Tomé and Príncipe,visa before travel,yes
+Guinea,Tanzania,visa before travel,no
+Guinea,The Gambia,visa-free,yes
+Guinea,Togo,visa-free,yes
+Guinea,Tunisia,visa-free,no
+Guinea,Uganda,visa before travel,no
+Guinea,Zambia,visa before travel,yes
+Guinea,Zimbabwe,visa before travel,yes
+Guinea-Bissau,Algeria,visa on arrival,no
+Guinea-Bissau,Angola,visa on arrival,yes
+Guinea-Bissau,Benin,visa-free,yes
+Guinea-Bissau,Botswana,visa on arrival,yes
+Guinea-Bissau,Burkina Faso,visa-free,yes
+Guinea-Bissau,Burundi,visa on arrival,no
+Guinea-Bissau,Cabo Verde,visa-free,yes
+Guinea-Bissau,Cameroon,visa on arrival,yes
+Guinea-Bissau,Central African Republic,visa on arrival,yes
+Guinea-Bissau,Chad,visa on arrival,yes
+Guinea-Bissau,Comoros,visa on arrival,no
+Guinea-Bissau,Côte d’Ivoire,visa-free,yes
+Guinea-Bissau,Democratic Republic of Congo,visa on arrival,yes
+Guinea-Bissau,Djibouti,visa on arrival,no
+Guinea-Bissau,Egypt,visa on arrival,yes
+Guinea-Bissau,Equatorial Guinea,visa on arrival,yes
+Guinea-Bissau,Eritrea,visa on arrival,no
+Guinea-Bissau,Eswatini,visa on arrival,yes
+Guinea-Bissau,Ethiopia,visa on arrival,yes
+Guinea-Bissau,Gabon,visa on arrival,yes
+Guinea-Bissau,Ghana,visa-free,yes
+Guinea-Bissau,Guinea,visa-free,yes
+Guinea-Bissau,Kenya,visa on arrival,yes
+Guinea-Bissau,Lesotho,visa on arrival,yes
+Guinea-Bissau,Liberia,visa-free,yes
+Guinea-Bissau,Libya,visa on arrival,no
+Guinea-Bissau,Madagascar,visa on arrival,no
+Guinea-Bissau,Malawi,visa on arrival,yes
+Guinea-Bissau,Mali,visa-free,yes
+Guinea-Bissau,Mauritania,visa on arrival,no
+Guinea-Bissau,Mauritius,visa on arrival,no
+Guinea-Bissau,Morocco,visa on arrival,yes
+Guinea-Bissau,Mozambique,visa on arrival,yes
+Guinea-Bissau,Namibia,visa on arrival,yes
+Guinea-Bissau,Niger,visa-free,yes
+Guinea-Bissau,Nigeria,visa-free,yes
+Guinea-Bissau,Republic of the Congo,visa on arrival,yes
+Guinea-Bissau,Rwanda,visa on arrival,yes
+Guinea-Bissau,Senegal,visa-free,yes
+Guinea-Bissau,Seychelles,visa on arrival,no
+Guinea-Bissau,Sierra Leone,visa-free,yes
+Guinea-Bissau,Somalia,visa on arrival,no
+Guinea-Bissau,South Africa,visa on arrival,yes
+Guinea-Bissau,South Sudan,visa on arrival,no
+Guinea-Bissau,Sudan,visa on arrival,no
+Guinea-Bissau,São Tomé and Príncipe,visa on arrival,yes
+Guinea-Bissau,Tanzania,visa on arrival,no
+Guinea-Bissau,The Gambia,visa-free,yes
+Guinea-Bissau,Togo,visa-free,yes
+Guinea-Bissau,Tunisia,visa on arrival,no
+Guinea-Bissau,Uganda,visa on arrival,no
+Guinea-Bissau,Zambia,visa on arrival,yes
+Guinea-Bissau,Zimbabwe,visa on arrival,yes
+Kenya,Algeria,visa-free,no
+Kenya,Angola,visa-free,yes
+Kenya,Benin,visa-free,yes
+Kenya,Botswana,visa-free,yes
+Kenya,Burkina Faso,visa-free,yes
+Kenya,Burundi,visa-free,no
+Kenya,Cabo Verde,visa-free,yes
+Kenya,Cameroon,visa-free,yes
+Kenya,Central African Republic,visa-free,yes
+Kenya,Chad,visa-free,yes
+Kenya,Comoros,visa-free,no
+Kenya,Côte d’Ivoire,visa-free,yes
+Kenya,Democratic Republic of Congo,visa-free,yes
+Kenya,Djibouti,visa-free,no
+Kenya,Egypt,visa-free,yes
+Kenya,Equatorial Guinea,visa-free,yes
+Kenya,Eritrea,visa-free,no
+Kenya,Eswatini,visa-free,yes
+Kenya,Ethiopia,visa-free,yes
+Kenya,Gabon,visa-free,yes
+Kenya,Ghana,visa-free,yes
+Kenya,Guinea,visa-free,yes
+Kenya,Guinea-Bissau,visa-free,yes
+Kenya,Lesotho,visa-free,yes
+Kenya,Liberia,visa-free,yes
+Kenya,Libya,visa before travel,no
+Kenya,Madagascar,visa-free,no
+Kenya,Malawi,visa-free,yes
+Kenya,Mali,visa-free,yes
+Kenya,Mauritania,visa-free,no
+Kenya,Mauritius,visa-free,no
+Kenya,Morocco,visa-free,yes
+Kenya,Mozambique,visa-free,yes
+Kenya,Namibia,visa-free,yes
+Kenya,Niger,visa-free,yes
+Kenya,Nigeria,visa-free,yes
+Kenya,Republic of the Congo,visa-free,yes
+Kenya,Rwanda,visa-free,yes
+Kenya,Senegal,visa-free,yes
+Kenya,Seychelles,visa-free,no
+Kenya,Sierra Leone,visa-free,yes
+Kenya,Somalia,visa before travel,no
+Kenya,South Africa,visa-free,yes
+Kenya,South Sudan,visa-free,no
+Kenya,Sudan,visa-free,no
+Kenya,São Tomé and Príncipe,visa-free,yes
+Kenya,Tanzania,visa-free,no
+Kenya,The Gambia,visa-free,yes
+Kenya,Togo,visa-free,yes
+Kenya,Tunisia,visa-free,no
+Kenya,Uganda,visa-free,no
+Kenya,Zambia,visa-free,yes
+Kenya,Zimbabwe,visa-free,yes
+Lesotho,Algeria,visa before travel,no
+Lesotho,Angola,visa-free,yes
+Lesotho,Benin,visa before travel,yes
+Lesotho,Botswana,visa-free,yes
+Lesotho,Burkina Faso,visa before travel,yes
+Lesotho,Burundi,visa before travel,no
+Lesotho,Cabo Verde,visa before travel,yes
+Lesotho,Cameroon,visa before travel,yes
+Lesotho,Central African Republic,visa before travel,yes
+Lesotho,Chad,visa before travel,yes
+Lesotho,Comoros,visa before travel,no
+Lesotho,Côte d’Ivoire,visa before travel,yes
+Lesotho,Democratic Republic of Congo,visa before travel,yes
+Lesotho,Djibouti,visa before travel,no
+Lesotho,Egypt,visa before travel,yes
+Lesotho,Equatorial Guinea,visa before travel,yes
+Lesotho,Eritrea,visa before travel,no
+Lesotho,Eswatini,visa-free,yes
+Lesotho,Ethiopia,visa before travel,yes
+Lesotho,Gabon,visa before travel,yes
+Lesotho,Ghana,visa-free,yes
+Lesotho,Guinea,visa before travel,yes
+Lesotho,Guinea-Bissau,visa before travel,yes
+Lesotho,Kenya,visa-free,yes
+Lesotho,Liberia,visa before travel,yes
+Lesotho,Libya,visa before travel,no
+Lesotho,Madagascar,visa-free,no
+Lesotho,Malawi,visa-free,yes
+Lesotho,Mali,visa before travel,yes
+Lesotho,Mauritania,visa before travel,no
+Lesotho,Mauritius,visa-free,no
+Lesotho,Morocco,visa before travel,yes
+Lesotho,Mozambique,visa-free,yes
+Lesotho,Namibia,visa-free,yes
+Lesotho,Niger,visa before travel,yes
+Lesotho,Nigeria,visa before travel,yes
+Lesotho,Republic of the Congo,visa before travel,yes
+Lesotho,Rwanda,visa before travel,yes
+Lesotho,Senegal,visa before travel,yes
+Lesotho,Seychelles,visa-free,no
+Lesotho,Sierra Leone,visa-free,yes
+Lesotho,Somalia,visa before travel,no
+Lesotho,South Africa,visa-free,yes
+Lesotho,South Sudan,visa before travel,no
+Lesotho,Sudan,visa before travel,no
+Lesotho,São Tomé and Príncipe,visa before travel,yes
+Lesotho,Tanzania,visa-free,no
+Lesotho,The Gambia,visa-free,yes
+Lesotho,Togo,visa before travel,yes
+Lesotho,Tunisia,visa before travel,no
+Lesotho,Uganda,visa-free,no
+Lesotho,Zambia,visa-free,yes
+Lesotho,Zimbabwe,visa-free,yes
+Liberia,Algeria,visa before travel,no
+Liberia,Angola,visa before travel,yes
+Liberia,Benin,visa-free,yes
+Liberia,Botswana,visa before travel,yes
+Liberia,Burkina Faso,visa-free,yes
+Liberia,Burundi,visa before travel,no
+Liberia,Cabo Verde,visa-free,yes
+Liberia,Cameroon,visa before travel,yes
+Liberia,Central African Republic,visa before travel,yes
+Liberia,Chad,visa before travel,yes
+Liberia,Comoros,visa before travel,no
+Liberia,Côte d’Ivoire,visa-free,yes
+Liberia,Democratic Republic of Congo,visa before travel,yes
+Liberia,Djibouti,visa before travel,no
+Liberia,Egypt,visa before travel,yes
+Liberia,Equatorial Guinea,visa before travel,yes
+Liberia,Eritrea,visa before travel,no
+Liberia,Eswatini,visa before travel,yes
+Liberia,Ethiopia,visa before travel,yes
+Liberia,Gabon,visa before travel,yes
+Liberia,Ghana,visa-free,yes
+Liberia,Guinea,visa-free,yes
+Liberia,Guinea-Bissau,visa-free,yes
+Liberia,Kenya,visa before travel,yes
+Liberia,Lesotho,visa before travel,yes
+Liberia,Libya,visa before travel,no
+Liberia,Madagascar,visa before travel,no
+Liberia,Malawi,visa before travel,yes
+Liberia,Mali,visa-free,yes
+Liberia,Mauritania,visa before travel,no
+Liberia,Mauritius,visa before travel,no
+Liberia,Morocco,visa before travel,yes
+Liberia,Mozambique,visa before travel,yes
+Liberia,Namibia,visa before travel,yes
+Liberia,Niger,visa-free,yes
+Liberia,Nigeria,visa-free,yes
+Liberia,Republic of the Congo,visa before travel,yes
+Liberia,Rwanda,visa-free,yes
+Liberia,Senegal,visa-free,yes
+Liberia,Seychelles,visa before travel,no
+Liberia,Sierra Leone,visa-free,yes
+Liberia,Somalia,visa before travel,no
+Liberia,South Africa,visa before travel,yes
+Liberia,South Sudan,visa before travel,no
+Liberia,Sudan,visa before travel,no
+Liberia,São Tomé and Príncipe,visa before travel,yes
+Liberia,Tanzania,visa before travel,no
+Liberia,The Gambia,visa-free,yes
+Liberia,Togo,visa-free,yes
+Liberia,Tunisia,visa before travel,no
+Liberia,Uganda,visa before travel,no
+Liberia,Zambia,visa before travel,yes
+Liberia,Zimbabwe,visa before travel,yes
+Libya,Algeria,visa-free,no
+Libya,Angola,visa before travel,no
+Libya,Benin,visa before travel,no
+Libya,Botswana,visa before travel,no
+Libya,Burkina Faso,visa before travel,no
+Libya,Burundi,visa before travel,no
+Libya,Cabo Verde,visa before travel,no
+Libya,Cameroon,visa before travel,no
+Libya,Central African Republic,visa before travel,no
+Libya,Chad,visa before travel,no
+Libya,Comoros,visa before travel,no
+Libya,Côte d’Ivoire,visa before travel,no
+Libya,Democratic Republic of Congo,visa before travel,no
+Libya,Djibouti,visa before travel,no
+Libya,Egypt,visa-free,no
+Libya,Equatorial Guinea,visa before travel,no
+Libya,Eritrea,visa before travel,no
+Libya,Eswatini,visa before travel,no
+Libya,Ethiopia,visa before travel,no
+Libya,Gabon,visa before travel,no
+Libya,Ghana,visa before travel,no
+Libya,Guinea,visa before travel,no
+Libya,Guinea-Bissau,visa before travel,no
+Libya,Kenya,visa before travel,no
+Libya,Lesotho,visa before travel,no
+Libya,Liberia,visa before travel,no
+Libya,Madagascar,visa before travel,no
+Libya,Malawi,visa before travel,no
+Libya,Mali,visa before travel,no
+Libya,Mauritania,visa-free,no
+Libya,Mauritius,visa before travel,no
+Libya,Morocco,visa before travel,no
+Libya,Mozambique,visa before travel,no
+Libya,Namibia,visa before travel,no
+Libya,Niger,visa before travel,no
+Libya,Nigeria,visa before travel,no
+Libya,Republic of the Congo,visa before travel,no
+Libya,Rwanda,visa before travel,no
+Libya,Senegal,visa before travel,no
+Libya,Seychelles,visa before travel,no
+Libya,Sierra Leone,visa before travel,no
+Libya,Somalia,visa before travel,no
+Libya,South Africa,visa before travel,no
+Libya,South Sudan,visa before travel,no
+Libya,Sudan,visa before travel,no
+Libya,São Tomé and Príncipe,visa before travel,no
+Libya,Tanzania,visa before travel,no
+Libya,The Gambia,visa before travel,no
+Libya,Togo,visa before travel,no
+Libya,Tunisia,visa-free,no
+Libya,Uganda,visa before travel,no
+Libya,Zambia,visa before travel,no
+Libya,Zimbabwe,visa before travel,no
+Madagascar,Algeria,visa on arrival,no
+Madagascar,Angola,visa on arrival,no
+Madagascar,Benin,visa on arrival,no
+Madagascar,Botswana,visa on arrival,no
+Madagascar,Burkina Faso,visa on arrival,no
+Madagascar,Burundi,visa before travel,no
+Madagascar,Cabo Verde,visa on arrival,no
+Madagascar,Cameroon,visa on arrival,no
+Madagascar,Central African Republic,visa on arrival,no
+Madagascar,Chad,visa on arrival,no
+Madagascar,Comoros,visa on arrival,no
+Madagascar,Côte d’Ivoire,visa on arrival,no
+Madagascar,Democratic Republic of Congo,visa on arrival,no
+Madagascar,Djibouti,visa on arrival,no
+Madagascar,Egypt,visa on arrival,no
+Madagascar,Equatorial Guinea,visa on arrival,no
+Madagascar,Eritrea,visa on arrival,no
+Madagascar,Eswatini,visa on arrival,no
+Madagascar,Ethiopia,visa on arrival,no
+Madagascar,Gabon,visa on arrival,no
+Madagascar,Ghana,visa on arrival,no
+Madagascar,Guinea,visa on arrival,no
+Madagascar,Guinea-Bissau,visa on arrival,no
+Madagascar,Kenya,visa on arrival,no
+Madagascar,Lesotho,visa on arrival,no
+Madagascar,Liberia,visa on arrival,no
+Madagascar,Libya,visa on arrival,no
+Madagascar,Malawi,visa on arrival,no
+Madagascar,Mali,visa on arrival,no
+Madagascar,Mauritania,visa on arrival,no
+Madagascar,Mauritius,visa on arrival,no
+Madagascar,Morocco,visa on arrival,no
+Madagascar,Mozambique,visa on arrival,no
+Madagascar,Namibia,visa on arrival,no
+Madagascar,Niger,visa on arrival,no
+Madagascar,Nigeria,visa on arrival,no
+Madagascar,Republic of the Congo,visa on arrival,no
+Madagascar,Rwanda,visa on arrival,no
+Madagascar,Senegal,visa on arrival,no
+Madagascar,Seychelles,visa on arrival,no
+Madagascar,Sierra Leone,visa on arrival,no
+Madagascar,Somalia,visa on arrival,no
+Madagascar,South Africa,visa on arrival,no
+Madagascar,South Sudan,visa on arrival,no
+Madagascar,Sudan,visa on arrival,no
+Madagascar,São Tomé and Príncipe,visa on arrival,no
+Madagascar,Tanzania,visa on arrival,no
+Madagascar,The Gambia,visa on arrival,no
+Madagascar,Togo,visa on arrival,no
+Madagascar,Tunisia,visa on arrival,no
+Madagascar,Uganda,visa on arrival,no
+Madagascar,Zambia,visa on arrival,no
+Madagascar,Zimbabwe,visa on arrival,no
+Malawi,Algeria,visa before travel,no
+Malawi,Angola,visa-free,yes
+Malawi,Benin,visa-free,yes
+Malawi,Botswana,visa-free,yes
+Malawi,Burkina Faso,visa on arrival,yes
+Malawi,Burundi,visa before travel,no
+Malawi,Cabo Verde,visa on arrival,yes
+Malawi,Cameroon,visa on arrival,yes
+Malawi,Central African Republic,visa before travel,yes
+Malawi,Chad,visa before travel,yes
+Malawi,Comoros,visa on arrival,no
+Malawi,Côte d’Ivoire,visa on arrival,yes
+Malawi,Democratic Republic of Congo,visa before travel,yes
+Malawi,Djibouti,visa before travel,no
+Malawi,Egypt,visa before travel,yes
+Malawi,Equatorial Guinea,visa on arrival,yes
+Malawi,Eritrea,visa before travel,no
+Malawi,Eswatini,visa-free,yes
+Malawi,Ethiopia,visa before travel,yes
+Malawi,Gabon,visa on arrival,yes
+Malawi,Ghana,visa-free,yes
+Malawi,Guinea,visa on arrival,yes
+Malawi,Guinea-Bissau,visa on arrival,yes
+Malawi,Kenya,visa-free,yes
+Malawi,Lesotho,visa-free,yes
+Malawi,Liberia,visa before travel,yes
+Malawi,Libya,visa before travel,no
+Malawi,Madagascar,visa on arrival,no
+Malawi,Mali,visa before travel,yes
+Malawi,Mauritania,visa before travel,no
+Malawi,Mauritius,visa-free,no
+Malawi,Morocco,visa before travel,yes
+Malawi,Mozambique,visa-free,yes
+Malawi,Namibia,visa-free,yes
+Malawi,Niger,visa before travel,yes
+Malawi,Nigeria,visa before travel,yes
+Malawi,Republic of the Congo,visa on arrival,yes
+Malawi,Rwanda,visa-free,yes
+Malawi,Senegal,visa before travel,yes
+Malawi,Seychelles,visa-free,no
+Malawi,Sierra Leone,visa on arrival,yes
+Malawi,Somalia,visa before travel,no
+Malawi,South Africa,visa-free,yes
+Malawi,South Sudan,visa before travel,no
+Malawi,Sudan,visa before travel,no
+Malawi,São Tomé and Príncipe,visa on arrival,yes
+Malawi,Tanzania,visa-free,no
+Malawi,The Gambia,visa-free,yes
+Malawi,Togo,visa before travel,yes
+Malawi,Tunisia,visa before travel,no
+Malawi,Uganda,visa-free,no
+Malawi,Zambia,visa-free,yes
+Malawi,Zimbabwe,visa-free,yes
+Mali,Algeria,visa-free,no
+Mali,Angola,visa before travel,yes
+Mali,Benin,visa-free,yes
+Mali,Botswana,visa before travel,yes
+Mali,Burkina Faso,visa-free,yes
+Mali,Burundi,visa before travel,no
+Mali,Cabo Verde,visa-free,yes
+Mali,Cameroon,visa-free,yes
+Mali,Central African Republic,visa before travel,yes
+Mali,Chad,visa-free,yes
+Mali,Comoros,visa before travel,no
+Mali,Côte d’Ivoire,visa-free,yes
+Mali,Democratic Republic of Congo,visa before travel,yes
+Mali,Djibouti,visa before travel,no
+Mali,Egypt,visa before travel,yes
+Mali,Equatorial Guinea,visa before travel,yes
+Mali,Eritrea,visa before travel,no
+Mali,Eswatini,visa before travel,yes
+Mali,Ethiopia,visa before travel,yes
+Mali,Gabon,visa before travel,yes
+Mali,Ghana,visa-free,yes
+Mali,Guinea,visa-free,yes
+Mali,Guinea-Bissau,visa-free,yes
+Mali,Kenya,visa before travel,yes
+Mali,Lesotho,visa before travel,yes
+Mali,Liberia,visa-free,yes
+Mali,Libya,visa before travel,no
+Mali,Madagascar,visa before travel,no
+Mali,Malawi,visa before travel,yes
+Mali,Mauritania,visa-free,no
+Mali,Mauritius,visa before travel,no
+Mali,Morocco,visa-free,yes
+Mali,Mozambique,visa before travel,yes
+Mali,Namibia,visa before travel,yes
+Mali,Niger,visa-free,yes
+Mali,Nigeria,visa-free,yes
+Mali,Republic of the Congo,visa before travel,yes
+Mali,Rwanda,visa on arrival,yes
+Mali,Senegal,visa-free,yes
+Mali,Seychelles,visa before travel,no
+Mali,Sierra Leone,visa-free,yes
+Mali,Somalia,visa before travel,no
+Mali,South Africa,visa before travel,yes
+Mali,South Sudan,visa before travel,no
+Mali,Sudan,visa before travel,no
+Mali,São Tomé and Príncipe,visa before travel,yes
+Mali,Tanzania,visa before travel,no
+Mali,The Gambia,visa-free,yes
+Mali,Togo,visa-free,yes
+Mali,Tunisia,visa-free,no
+Mali,Uganda,visa before travel,no
+Mali,Zambia,visa before travel,yes
+Mali,Zimbabwe,visa before travel,yes
+Mauritania,Algeria,visa-free,no
+Mauritania,Angola,visa before travel,no
+Mauritania,Benin,visa before travel,no
+Mauritania,Botswana,visa before travel,no
+Mauritania,Burkina Faso,visa-free,no
+Mauritania,Burundi,visa before travel,no
+Mauritania,Cabo Verde,visa before travel,no
+Mauritania,Cameroon,visa before travel,no
+Mauritania,Central African Republic,visa before travel,no
+Mauritania,Chad,visa-free,no
+Mauritania,Comoros,visa before travel,no
+Mauritania,Côte d’Ivoire,visa-free,no
+Mauritania,Democratic Republic of Congo,visa before travel,no
+Mauritania,Djibouti,visa before travel,no
+Mauritania,Egypt,visa before travel,no
+Mauritania,Equatorial Guinea,visa before travel,no
+Mauritania,Eritrea,visa before travel,no
+Mauritania,Eswatini,visa before travel,no
+Mauritania,Ethiopia,visa before travel,no
+Mauritania,Gabon,visa before travel,no
+Mauritania,Ghana,visa before travel,no
+Mauritania,Guinea,visa before travel,no
+Mauritania,Guinea-Bissau,visa before travel,no
+Mauritania,Kenya,visa before travel,no
+Mauritania,Lesotho,visa before travel,no
+Mauritania,Liberia,visa before travel,no
+Mauritania,Libya,visa-free,no
+Mauritania,Madagascar,visa before travel,no
+Mauritania,Malawi,visa before travel,no
+Mauritania,Mali,visa-free,no
+Mauritania,Mauritius,visa before travel,no
+Mauritania,Morocco,visa before travel,no
+Mauritania,Mozambique,visa before travel,no
+Mauritania,Namibia,visa before travel,no
+Mauritania,Niger,visa-free,no
+Mauritania,Nigeria,visa before travel,no
+Mauritania,Republic of the Congo,visa before travel,no
+Mauritania,Rwanda,visa before travel,no
+Mauritania,Senegal,visa-free,no
+Mauritania,Seychelles,visa before travel,no
+Mauritania,Sierra Leone,visa before travel,no
+Mauritania,Somalia,visa before travel,no
+Mauritania,South Africa,visa before travel,no
+Mauritania,South Sudan,visa before travel,no
+Mauritania,Sudan,visa before travel,no
+Mauritania,São Tomé and Príncipe,visa before travel,no
+Mauritania,Tanzania,visa before travel,no
+Mauritania,The Gambia,visa-free,no
+Mauritania,Togo,visa before travel,no
+Mauritania,Tunisia,visa-free,no
+Mauritania,Uganda,visa before travel,no
+Mauritania,Zambia,visa before travel,no
+Mauritania,Zimbabwe,visa before travel,no
+Mauritius,Algeria,visa on arrival,no
+Mauritius,Angola,visa-free,no
+Mauritius,Benin,visa-free,no
+Mauritius,Botswana,visa-free,no
+Mauritius,Burkina Faso,visa on arrival,no
+Mauritius,Burundi,visa-free,no
+Mauritius,Cabo Verde,visa-free,no
+Mauritius,Cameroon,visa on arrival,no
+Mauritius,Central African Republic,visa on arrival,no
+Mauritius,Chad,visa-free,no
+Mauritius,Comoros,visa on arrival,no
+Mauritius,Côte d’Ivoire,visa on arrival,no
+Mauritius,Democratic Republic of Congo,visa-free,no
+Mauritius,Djibouti,visa on arrival,no
+Mauritius,Egypt,visa-free,no
+Mauritius,Equatorial Guinea,visa on arrival,no
+Mauritius,Eritrea,visa on arrival,no
+Mauritius,Eswatini,visa-free,no
+Mauritius,Ethiopia,visa on arrival,no
+Mauritius,Gabon,visa-free,no
+Mauritius,Ghana,visa-free,no
+Mauritius,Guinea,visa on arrival,no
+Mauritius,Guinea-Bissau,visa on arrival,no
+Mauritius,Kenya,visa-free,no
+Mauritius,Lesotho,visa-free,no
+Mauritius,Liberia,visa on arrival,no
+Mauritius,Libya,visa before travel,no
+Mauritius,Madagascar,visa on arrival,no
+Mauritius,Malawi,visa-free,no
+Mauritius,Mali,visa before travel,no
+Mauritius,Mauritania,visa on arrival,no
+Mauritius,Morocco,visa on arrival,no
+Mauritius,Mozambique,visa-free,no
+Mauritius,Namibia,visa-free,no
+Mauritius,Niger,visa on arrival,no
+Mauritius,Nigeria,visa on arrival,no
+Mauritius,Republic of the Congo,visa-free,no
+Mauritius,Rwanda,visa-free,no
+Mauritius,Senegal,visa on arrival,no
+Mauritius,Seychelles,visa-free,no
+Mauritius,Sierra Leone,visa-free,no
+Mauritius,Somalia,visa before travel,no
+Mauritius,South Africa,visa-free,no
+Mauritius,South Sudan,visa before travel,no
+Mauritius,Sudan,visa before travel,no
+Mauritius,São Tomé and Príncipe,visa on arrival,no
+Mauritius,Tanzania,visa-free,no
+Mauritius,The Gambia,visa-free,no
+Mauritius,Togo,visa on arrival,no
+Mauritius,Tunisia,visa-free,no
+Mauritius,Uganda,visa-free,no
+Mauritius,Zambia,visa-free,no
+Mauritius,Zimbabwe,visa-free,no
+Morocco,Algeria,visa-free,no
+Morocco,Angola,visa before travel,yes
+Morocco,Benin,visa before travel,yes
+Morocco,Botswana,visa before travel,yes
+Morocco,Burkina Faso,visa-free,yes
+Morocco,Burundi,visa before travel,no
+Morocco,Cabo Verde,visa-free,yes
+Morocco,Cameroon,visa before travel,yes
+Morocco,Central African Republic,visa before travel,yes
+Morocco,Chad,visa before travel,yes
+Morocco,Comoros,visa before travel,no
+Morocco,Côte d’Ivoire,visa before travel,yes
+Morocco,Democratic Republic of Congo,visa before travel,yes
+Morocco,Djibouti,visa before travel,no
+Morocco,Egypt,visa before travel,yes
+Morocco,Equatorial Guinea,visa before travel,yes
+Morocco,Eritrea,visa before travel,no
+Morocco,Eswatini,visa before travel,yes
+Morocco,Ethiopia,visa before travel,yes
+Morocco,Gabon,visa-free,yes
+Morocco,Ghana,visa before travel,yes
+Morocco,Guinea,visa before travel,yes
+Morocco,Guinea-Bissau,visa before travel,yes
+Morocco,Kenya,visa before travel,yes
+Morocco,Lesotho,visa before travel,yes
+Morocco,Liberia,visa before travel,yes
+Morocco,Libya,visa before travel,no
+Morocco,Madagascar,visa before travel,no
+Morocco,Malawi,visa before travel,yes
+Morocco,Mali,visa-free,yes
+Morocco,Mauritania,visa before travel,no
+Morocco,Mauritius,visa before travel,no
+Morocco,Mozambique,visa before travel,yes
+Morocco,Namibia,visa before travel,yes
+Morocco,Niger,visa-free,yes
+Morocco,Nigeria,visa before travel,yes
+Morocco,Republic of the Congo,visa before travel,yes
+Morocco,Rwanda,visa before travel,yes
+Morocco,Senegal,visa-free,yes
+Morocco,Seychelles,visa before travel,no
+Morocco,Sierra Leone,visa before travel,yes
+Morocco,Somalia,visa before travel,no
+Morocco,South Africa,visa before travel,yes
+Morocco,South Sudan,visa before travel,no
+Morocco,Sudan,visa before travel,no
+Morocco,São Tomé and Príncipe,visa before travel,yes
+Morocco,Tanzania,visa before travel,no
+Morocco,The Gambia,visa before travel,yes
+Morocco,Togo,visa-free,yes
+Morocco,Tunisia,visa-free,no
+Morocco,Uganda,visa before travel,no
+Morocco,Zambia,visa before travel,yes
+Morocco,Zimbabwe,visa before travel,yes
+Mozambique,Algeria,visa on arrival,no
+Mozambique,Angola,visa-free,yes
+Mozambique,Benin,visa on arrival,yes
+Mozambique,Botswana,visa-free,yes
+Mozambique,Burkina Faso,visa on arrival,yes
+Mozambique,Burundi,visa on arrival,no
+Mozambique,Cabo Verde,visa-free,yes
+Mozambique,Cameroon,visa on arrival,yes
+Mozambique,Central African Republic,visa on arrival,yes
+Mozambique,Chad,visa on arrival,yes
+Mozambique,Comoros,visa on arrival,no
+Mozambique,Côte d’Ivoire,visa before travel,yes
+Mozambique,Democratic Republic of Congo,visa on arrival,yes
+Mozambique,Djibouti,visa on arrival,no
+Mozambique,Egypt,visa on arrival,yes
+Mozambique,Equatorial Guinea,visa on arrival,yes
+Mozambique,Eritrea,visa before travel,no
+Mozambique,Eswatini,visa-free,yes
+Mozambique,Ethiopia,visa on arrival,yes
+Mozambique,Gabon,visa on arrival,yes
+Mozambique,Ghana,visa before travel,yes
+Mozambique,Guinea,visa on arrival,yes
+Mozambique,Guinea-Bissau,visa on arrival,yes
+Mozambique,Kenya,visa-free,yes
+Mozambique,Lesotho,visa-free,yes
+Mozambique,Liberia,visa on arrival,yes
+Mozambique,Libya,visa on arrival,no
+Mozambique,Madagascar,visa on arrival,no
+Mozambique,Malawi,visa-free,yes
+Mozambique,Mali,visa on arrival,yes
+Mozambique,Mauritania,visa on arrival,no
+Mozambique,Mauritius,visa-free,no
+Mozambique,Morocco,visa on arrival,yes
+Mozambique,Namibia,visa-free,yes
+Mozambique,Niger,visa on arrival,yes
+Mozambique,Nigeria,visa on arrival,yes
+Mozambique,Republic of the Congo,visa on arrival,yes
+Mozambique,Rwanda,visa-free,yes
+Mozambique,Senegal,visa before travel,yes
+Mozambique,Seychelles,visa-free,no
+Mozambique,Sierra Leone,visa on arrival,yes
+Mozambique,Somalia,visa before travel,no
+Mozambique,South Africa,visa-free,yes
+Mozambique,South Sudan,visa on arrival,no
+Mozambique,Sudan,visa on arrival,no
+Mozambique,São Tomé and Príncipe,visa on arrival,yes
+Mozambique,Tanzania,visa-free,no
+Mozambique,The Gambia,visa on arrival,yes
+Mozambique,Togo,visa on arrival,yes
+Mozambique,Tunisia,visa on arrival,no
+Mozambique,Uganda,visa-free,no
+Mozambique,Zambia,visa-free,yes
+Mozambique,Zimbabwe,visa-free,yes
+Namibia,Algeria,visa before travel,no
+Namibia,Angola,visa-free,yes
+Namibia,Benin,visa on arrival,yes
+Namibia,Botswana,visa-free,yes
+Namibia,Burkina Faso,visa on arrival,yes
+Namibia,Burundi,visa on arrival,no
+Namibia,Cabo Verde,visa on arrival,yes
+Namibia,Cameroon,visa on arrival,yes
+Namibia,Central African Republic,visa on arrival,yes
+Namibia,Chad,visa on arrival,yes
+Namibia,Comoros,visa on arrival,no
+Namibia,Côte d’Ivoire,visa on arrival,yes
+Namibia,Democratic Republic of Congo,visa before travel,yes
+Namibia,Djibouti,visa on arrival,no
+Namibia,Egypt,visa before travel,yes
+Namibia,Equatorial Guinea,visa on arrival,yes
+Namibia,Eritrea,visa on arrival,no
+Namibia,Eswatini,visa-free,yes
+Namibia,Ethiopia,visa before travel,yes
+Namibia,Gabon,visa on arrival,yes
+Namibia,Ghana,visa on arrival,yes
+Namibia,Guinea,visa on arrival,yes
+Namibia,Guinea-Bissau,visa on arrival,yes
+Namibia,Kenya,visa-free,yes
+Namibia,Lesotho,visa-free,yes
+Namibia,Liberia,visa on arrival,yes
+Namibia,Libya,visa before travel,no
+Namibia,Madagascar,visa on arrival,no
+Namibia,Malawi,visa-free,yes
+Namibia,Mali,visa before travel,yes
+Namibia,Mauritania,visa on arrival,no
+Namibia,Mauritius,visa-free,no
+Namibia,Morocco,visa before travel,yes
+Namibia,Mozambique,visa-free,yes
+Namibia,Niger,visa on arrival,yes
+Namibia,Nigeria,visa before travel,yes
+Namibia,Republic of the Congo,visa before travel,yes
+Namibia,Rwanda,visa on arrival,yes
+Namibia,Senegal,visa before travel,yes
+Namibia,Seychelles,visa-free,no
+Namibia,Sierra Leone,visa on arrival,yes
+Namibia,Somalia,visa before travel,no
+Namibia,South Africa,visa-free,yes
+Namibia,South Sudan,visa before travel,no
+Namibia,Sudan,visa before travel,no
+Namibia,São Tomé and Príncipe,visa on arrival,yes
+Namibia,Tanzania,visa-free,no
+Namibia,The Gambia,visa on arrival,yes
+Namibia,Togo,visa on arrival,yes
+Namibia,Tunisia,visa on arrival,no
+Namibia,Uganda,visa on arrival,no
+Namibia,Zambia,visa-free,yes
+Namibia,Zimbabwe,visa-free,yes
+Niger,Algeria,visa before travel,no
+Niger,Angola,visa before travel,yes
+Niger,Benin,visa-free,yes
+Niger,Botswana,visa before travel,yes
+Niger,Burkina Faso,visa-free,yes
+Niger,Burundi,visa before travel,no
+Niger,Cabo Verde,visa-free,yes
+Niger,Cameroon,visa before travel,yes
+Niger,Central African Republic,visa before travel,yes
+Niger,Chad,visa-free,yes
+Niger,Comoros,visa before travel,no
+Niger,Côte d’Ivoire,visa-free,yes
+Niger,Democratic Republic of Congo,visa before travel,yes
+Niger,Djibouti,visa before travel,no
+Niger,Egypt,visa before travel,yes
+Niger,Equatorial Guinea,visa before travel,yes
+Niger,Eritrea,visa before travel,no
+Niger,Eswatini,visa before travel,yes
+Niger,Ethiopia,visa before travel,yes
+Niger,Gabon,visa before travel,yes
+Niger,Ghana,visa-free,yes
+Niger,Guinea,visa-free,yes
+Niger,Guinea-Bissau,visa-free,yes
+Niger,Kenya,visa before travel,yes
+Niger,Lesotho,visa before travel,yes
+Niger,Liberia,visa-free,yes
+Niger,Libya,visa before travel,no
+Niger,Madagascar,visa before travel,no
+Niger,Malawi,visa before travel,yes
+Niger,Mali,visa-free,yes
+Niger,Mauritania,visa-free,no
+Niger,Mauritius,visa before travel,no
+Niger,Morocco,visa-free,yes
+Niger,Mozambique,visa before travel,yes
+Niger,Namibia,visa before travel,yes
+Niger,Nigeria,visa-free,yes
+Niger,Republic of the Congo,visa before travel,yes
+Niger,Rwanda,visa-free,yes
+Niger,Senegal,visa-free,yes
+Niger,Seychelles,visa before travel,no
+Niger,Sierra Leone,visa-free,yes
+Niger,Somalia,visa before travel,no
+Niger,South Africa,visa before travel,yes
+Niger,South Sudan,visa before travel,no
+Niger,Sudan,visa before travel,no
+Niger,São Tomé and Príncipe,visa before travel,yes
+Niger,Tanzania,visa before travel,no
+Niger,The Gambia,visa-free,yes
+Niger,Togo,visa-free,yes
+Niger,Tunisia,visa-free,no
+Niger,Uganda,visa before travel,no
+Niger,Zambia,visa before travel,yes
+Niger,Zimbabwe,visa before travel,yes
+Nigeria,Algeria,visa before travel,no
+Nigeria,Angola,visa before travel,yes
+Nigeria,Benin,visa-free,yes
+Nigeria,Botswana,visa before travel,yes
+Nigeria,Burkina Faso,visa-free,yes
+Nigeria,Burundi,visa before travel,no
+Nigeria,Cabo Verde,visa-free,yes
+Nigeria,Cameroon,visa-free,yes
+Nigeria,Central African Republic,visa before travel,yes
+Nigeria,Chad,visa-free,yes
+Nigeria,Comoros,visa before travel,no
+Nigeria,Côte d’Ivoire,visa-free,yes
+Nigeria,Democratic Republic of Congo,visa before travel,yes
+Nigeria,Djibouti,visa before travel,no
+Nigeria,Egypt,visa before travel,yes
+Nigeria,Equatorial Guinea,visa before travel,yes
+Nigeria,Eritrea,visa before travel,no
+Nigeria,Eswatini,visa before travel,yes
+Nigeria,Ethiopia,visa before travel,yes
+Nigeria,Gabon,visa before travel,yes
+Nigeria,Ghana,visa-free,yes
+Nigeria,Guinea,visa-free,yes
+Nigeria,Guinea-Bissau,visa-free,yes
+Nigeria,Kenya,visa before travel,yes
+Nigeria,Lesotho,visa before travel,yes
+Nigeria,Liberia,visa-free,yes
+Nigeria,Libya,visa before travel,no
+Nigeria,Madagascar,visa before travel,no
+Nigeria,Malawi,visa before travel,yes
+Nigeria,Mali,visa-free,yes
+Nigeria,Mauritania,visa before travel,no
+Nigeria,Mauritius,visa before travel,no
+Nigeria,Morocco,visa before travel,yes
+Nigeria,Mozambique,visa before travel,yes
+Nigeria,Namibia,visa before travel,yes
+Nigeria,Niger,visa-free,yes
+Nigeria,Republic of the Congo,visa before travel,yes
+Nigeria,Rwanda,visa-free,yes
+Nigeria,Senegal,visa-free,yes
+Nigeria,Seychelles,visa-free,no
+Nigeria,Sierra Leone,visa-free,yes
+Nigeria,Somalia,visa before travel,no
+Nigeria,South Africa,visa before travel,yes
+Nigeria,South Sudan,visa before travel,no
+Nigeria,Sudan,visa before travel,no
+Nigeria,São Tomé and Príncipe,visa before travel,yes
+Nigeria,Tanzania,visa before travel,no
+Nigeria,The Gambia,visa-free,yes
+Nigeria,Togo,visa-free,yes
+Nigeria,Tunisia,visa before travel,no
+Nigeria,Uganda,visa before travel,no
+Nigeria,Zambia,visa before travel,yes
+Nigeria,Zimbabwe,visa before travel,yes
+Republic of the Congo,Algeria,visa before travel,no
+Republic of the Congo,Angola,visa before travel,yes
+Republic of the Congo,Benin,visa on arrival,yes
+Republic of the Congo,Botswana,visa before travel,yes
+Republic of the Congo,Burkina Faso,visa on arrival,yes
+Republic of the Congo,Burundi,visa before travel,no
+Republic of the Congo,Cabo Verde,visa before travel,yes
+Republic of the Congo,Cameroon,visa-free,yes
+Republic of the Congo,Central African Republic,visa-free,yes
+Republic of the Congo,Chad,visa-free,yes
+Republic of the Congo,Comoros,visa before travel,no
+Republic of the Congo,Côte d’Ivoire,visa on arrival,yes
+Republic of the Congo,Democratic Republic of Congo,visa before travel,yes
+Republic of the Congo,Djibouti,visa before travel,no
+Republic of the Congo,Egypt,visa before travel,yes
+Republic of the Congo,Equatorial Guinea,visa-free,yes
+Republic of the Congo,Eritrea,visa before travel,no
+Republic of the Congo,Eswatini,visa before travel,yes
+Republic of the Congo,Ethiopia,visa before travel,yes
+Republic of the Congo,Gabon,visa-free,yes
+Republic of the Congo,Ghana,visa before travel,yes
+Republic of the Congo,Guinea,visa before travel,yes
+Republic of the Congo,Guinea-Bissau,visa before travel,yes
+Republic of the Congo,Kenya,visa-free,yes
+Republic of the Congo,Lesotho,visa before travel,yes
+Republic of the Congo,Liberia,visa before travel,yes
+Republic of the Congo,Libya,visa before travel,no
+Republic of the Congo,Madagascar,visa before travel,no
+Republic of the Congo,Malawi,visa before travel,yes
+Republic of the Congo,Mali,visa before travel,yes
+Republic of the Congo,Mauritania,visa on arrival,no
+Republic of the Congo,Mauritius,visa before travel,no
+Republic of the Congo,Morocco,visa on arrival,yes
+Republic of the Congo,Mozambique,visa before travel,yes
+Republic of the Congo,Namibia,visa before travel,yes
+Republic of the Congo,Niger,visa on arrival,yes
+Republic of the Congo,Nigeria,visa before travel,yes
+Republic of the Congo,Rwanda,visa before travel,yes
+Republic of the Congo,Senegal,visa on arrival,yes
+Republic of the Congo,Seychelles,visa before travel,no
+Republic of the Congo,Sierra Leone,visa before travel,yes
+Republic of the Congo,Somalia,visa before travel,no
+Republic of the Congo,South Africa,visa before travel,yes
+Republic of the Congo,South Sudan,visa before travel,no
+Republic of the Congo,Sudan,visa before travel,no
+Republic of the Congo,São Tomé and Príncipe,visa before travel,yes
+Republic of the Congo,Tanzania,visa before travel,no
+Republic of the Congo,The Gambia,visa before travel,yes
+Republic of the Congo,Togo,visa on arrival,yes
+Republic of the Congo,Tunisia,visa before travel,no
+Republic of the Congo,Uganda,visa before travel,no
+Republic of the Congo,Zambia,visa before travel,yes
+Republic of the Congo,Zimbabwe,visa before travel,yes
+Rwanda,Algeria,visa-free,no
+Rwanda,Angola,visa-free,yes
+Rwanda,Benin,visa-free,yes
+Rwanda,Botswana,visa-free,yes
+Rwanda,Burkina Faso,visa-free,yes
+Rwanda,Burundi,visa-free,no
+Rwanda,Cabo Verde,visa-free,yes
+Rwanda,Cameroon,visa-free,yes
+Rwanda,Central African Republic,visa-free,yes
+Rwanda,Chad,visa-free,yes
+Rwanda,Comoros,visa-free,no
+Rwanda,Côte d’Ivoire,visa-free,yes
+Rwanda,Democratic Republic of Congo,visa-free,yes
+Rwanda,Djibouti,visa-free,no
+Rwanda,Egypt,visa-free,yes
+Rwanda,Equatorial Guinea,visa-free,yes
+Rwanda,Eritrea,visa-free,no
+Rwanda,Eswatini,visa-free,yes
+Rwanda,Ethiopia,visa-free,yes
+Rwanda,Gabon,visa-free,yes
+Rwanda,Ghana,visa-free,yes
+Rwanda,Guinea,visa-free,yes
+Rwanda,Guinea-Bissau,visa-free,yes
+Rwanda,Kenya,visa-free,yes
+Rwanda,Lesotho,visa-free,yes
+Rwanda,Liberia,visa-free,yes
+Rwanda,Libya,visa-free,no
+Rwanda,Madagascar,visa-free,no
+Rwanda,Malawi,visa-free,yes
+Rwanda,Mali,visa-free,yes
+Rwanda,Mauritania,visa-free,no
+Rwanda,Mauritius,visa-free,no
+Rwanda,Morocco,visa-free,yes
+Rwanda,Mozambique,visa-free,yes
+Rwanda,Namibia,visa-free,yes
+Rwanda,Niger,visa-free,yes
+Rwanda,Nigeria,visa-free,yes
+Rwanda,Republic of the Congo,visa-free,yes
+Rwanda,Senegal,visa-free,yes
+Rwanda,Seychelles,visa-free,no
+Rwanda,Sierra Leone,visa-free,yes
+Rwanda,Somalia,visa-free,no
+Rwanda,South Africa,visa-free,yes
+Rwanda,South Sudan,visa-free,no
+Rwanda,Sudan,visa-free,no
+Rwanda,São Tomé and Príncipe,visa-free,yes
+Rwanda,Tanzania,visa-free,no
+Rwanda,The Gambia,visa-free,yes
+Rwanda,Togo,visa-free,yes
+Rwanda,Tunisia,visa-free,no
+Rwanda,Uganda,visa-free,no
+Rwanda,Zambia,visa-free,yes
+Rwanda,Zimbabwe,visa-free,yes
+Senegal,Algeria,visa on arrival,no
+Senegal,Angola,visa on arrival,yes
+Senegal,Benin,visa-free,yes
+Senegal,Botswana,visa on arrival,yes
+Senegal,Burkina Faso,visa-free,yes
+Senegal,Burundi,visa on arrival,no
+Senegal,Cabo Verde,visa-free,yes
+Senegal,Cameroon,visa on arrival,yes
+Senegal,Central African Republic,visa-free,yes
+Senegal,Chad,visa on arrival,yes
+Senegal,Comoros,visa on arrival,no
+Senegal,Côte d’Ivoire,visa-free,yes
+Senegal,Democratic Republic of Congo,visa on arrival,yes
+Senegal,Djibouti,visa-free,no
+Senegal,Egypt,visa on arrival,yes
+Senegal,Equatorial Guinea,visa on arrival,yes
+Senegal,Eritrea,visa before travel,no
+Senegal,Eswatini,visa on arrival,yes
+Senegal,Ethiopia,visa on arrival,yes
+Senegal,Gabon,visa on arrival,yes
+Senegal,Ghana,visa-free,yes
+Senegal,Guinea,visa-free,yes
+Senegal,Guinea-Bissau,visa-free,yes
+Senegal,Kenya,visa on arrival,yes
+Senegal,Lesotho,visa on arrival,yes
+Senegal,Liberia,visa-free,yes
+Senegal,Libya,visa on arrival,no
+Senegal,Madagascar,visa on arrival,no
+Senegal,Malawi,visa on arrival,yes
+Senegal,Mali,visa-free,yes
+Senegal,Mauritania,visa-free,no
+Senegal,Mauritius,visa-free,no
+Senegal,Morocco,visa-free,yes
+Senegal,Mozambique,visa before travel,yes
+Senegal,Namibia,visa on arrival,yes
+Senegal,Niger,visa-free,yes
+Senegal,Nigeria,visa-free,yes
+Senegal,Republic of the Congo,visa-free,yes
+Senegal,Rwanda,visa-free,yes
+Senegal,Seychelles,visa on arrival,no
+Senegal,Sierra Leone,visa-free,yes
+Senegal,Somalia,visa before travel,no
+Senegal,South Africa,visa on arrival,yes
+Senegal,South Sudan,visa before travel,no
+Senegal,Sudan,visa before travel,no
+Senegal,São Tomé and Príncipe,visa before travel,yes
+Senegal,Tanzania,visa on arrival,no
+Senegal,The Gambia,visa-free,yes
+Senegal,Togo,visa-free,yes
+Senegal,Tunisia,visa-free,no
+Senegal,Uganda,visa on arrival,no
+Senegal,Zambia,visa on arrival,yes
+Senegal,Zimbabwe,visa on arrival,yes
+Seychelles,Algeria,visa before travel,no
+Seychelles,Angola,visa before travel,no
+Seychelles,Benin,visa before travel,no
+Seychelles,Botswana,visa before travel,no
+Seychelles,Burkina Faso,visa before travel,no
+Seychelles,Burundi,visa before travel,no
+Seychelles,Cabo Verde,visa before travel,no
+Seychelles,Cameroon,visa before travel,no
+Seychelles,Central African Republic,visa before travel,no
+Seychelles,Chad,visa before travel,no
+Seychelles,Comoros,visa before travel,no
+Seychelles,Côte d’Ivoire,visa before travel,no
+Seychelles,Democratic Republic of Congo,visa before travel,no
+Seychelles,Djibouti,visa before travel,no
+Seychelles,Egypt,visa before travel,no
+Seychelles,Equatorial Guinea,visa before travel,no
+Seychelles,Eritrea,visa before travel,no
+Seychelles,Eswatini,visa before travel,no
+Seychelles,Ethiopia,visa before travel,no
+Seychelles,Gabon,visa before travel,no
+Seychelles,Ghana,visa before travel,no
+Seychelles,Guinea,visa before travel,no
+Seychelles,Guinea-Bissau,visa before travel,no
+Seychelles,Kenya,visa before travel,no
+Seychelles,Lesotho,visa before travel,no
+Seychelles,Liberia,visa before travel,no
+Seychelles,Libya,visa before travel,no
+Seychelles,Madagascar,visa before travel,no
+Seychelles,Malawi,visa before travel,no
+Seychelles,Mali,visa before travel,no
+Seychelles,Mauritania,visa before travel,no
+Seychelles,Mauritius,visa before travel,no
+Seychelles,Morocco,visa before travel,no
+Seychelles,Mozambique,visa before travel,no
+Seychelles,Namibia,visa before travel,no
+Seychelles,Niger,visa before travel,no
+Seychelles,Nigeria,visa before travel,no
+Seychelles,Republic of the Congo,visa before travel,no
+Seychelles,Rwanda,visa before travel,no
+Seychelles,Senegal,visa before travel,no
+Seychelles,Sierra Leone,visa before travel,no
+Seychelles,Somalia,visa before travel,no
+Seychelles,South Africa,visa before travel,no
+Seychelles,South Sudan,visa before travel,no
+Seychelles,Sudan,visa before travel,no
+Seychelles,São Tomé and Príncipe,visa before travel,no
+Seychelles,Tanzania,visa before travel,no
+Seychelles,The Gambia,visa before travel,no
+Seychelles,Togo,visa before travel,no
+Seychelles,Tunisia,visa before travel,no
+Seychelles,Uganda,visa before travel,no
+Seychelles,Zambia,visa before travel,no
+Seychelles,Zimbabwe,visa before travel,no
+Sierra Leone,Algeria,visa on arrival,no
+Sierra Leone,Angola,visa on arrival,yes
+Sierra Leone,Benin,visa-free,yes
+Sierra Leone,Botswana,visa on arrival,yes
+Sierra Leone,Burkina Faso,visa-free,yes
+Sierra Leone,Burundi,visa on arrival,no
+Sierra Leone,Cabo Verde,visa-free,yes
+Sierra Leone,Cameroon,visa on arrival,yes
+Sierra Leone,Central African Republic,visa on arrival,yes
+Sierra Leone,Chad,visa on arrival,yes
+Sierra Leone,Comoros,visa on arrival,no
+Sierra Leone,Côte d’Ivoire,visa-free,yes
+Sierra Leone,Democratic Republic of Congo,visa on arrival,yes
+Sierra Leone,Djibouti,visa before travel,no
+Sierra Leone,Egypt,visa on arrival,yes
+Sierra Leone,Equatorial Guinea,visa before travel,yes
+Sierra Leone,Eritrea,visa on arrival,no
+Sierra Leone,Eswatini,visa on arrival,yes
+Sierra Leone,Ethiopia,visa before travel,yes
+Sierra Leone,Gabon,visa on arrival,yes
+Sierra Leone,Ghana,visa-free,yes
+Sierra Leone,Guinea,visa-free,yes
+Sierra Leone,Guinea-Bissau,visa-free,yes
+Sierra Leone,Kenya,visa on arrival,yes
+Sierra Leone,Lesotho,visa on arrival,yes
+Sierra Leone,Liberia,visa-free,yes
+Sierra Leone,Libya,visa on arrival,no
+Sierra Leone,Madagascar,visa on arrival,no
+Sierra Leone,Malawi,visa on arrival,yes
+Sierra Leone,Mali,visa-free,yes
+Sierra Leone,Mauritania,visa-free,no
+Sierra Leone,Mauritius,visa on arrival,no
+Sierra Leone,Morocco,visa on arrival,yes
+Sierra Leone,Mozambique,visa on arrival,yes
+Sierra Leone,Namibia,visa on arrival,yes
+Sierra Leone,Niger,visa-free,yes
+Sierra Leone,Nigeria,visa-free,yes
+Sierra Leone,Republic of the Congo,visa on arrival,yes
+Sierra Leone,Rwanda,visa on arrival,yes
+Sierra Leone,Senegal,visa-free,yes
+Sierra Leone,Seychelles,visa on arrival,no
+Sierra Leone,Somalia,visa on arrival,no
+Sierra Leone,South Africa,visa on arrival,yes
+Sierra Leone,South Sudan,visa on arrival,no
+Sierra Leone,Sudan,visa on arrival,no
+Sierra Leone,São Tomé and Príncipe,visa on arrival,yes
+Sierra Leone,Tanzania,visa on arrival,no
+Sierra Leone,The Gambia,visa-free,yes
+Sierra Leone,Togo,visa-free,yes
+Sierra Leone,Tunisia,visa on arrival,no
+Sierra Leone,Uganda,visa on arrival,no
+Sierra Leone,Zambia,visa on arrival,yes
+Sierra Leone,Zimbabwe,visa on arrival,yes
+Somalia,Algeria,visa on arrival,no
+Somalia,Angola,visa before travel,no
+Somalia,Benin,visa before travel,no
+Somalia,Botswana,visa before travel,no
+Somalia,Burkina Faso,visa before travel,no
+Somalia,Burundi,visa on arrival,no
+Somalia,Cabo Verde,visa before travel,no
+Somalia,Cameroon,visa before travel,no
+Somalia,Central African Republic,visa before travel,no
+Somalia,Chad,visa before travel,no
+Somalia,Comoros,visa on arrival,no
+Somalia,Côte d’Ivoire,visa before travel,no
+Somalia,Democratic Republic of Congo,visa before travel,no
+Somalia,Djibouti,visa on arrival,no
+Somalia,Egypt,visa on arrival,no
+Somalia,Equatorial Guinea,visa before travel,no
+Somalia,Eritrea,visa before travel,no
+Somalia,Eswatini,visa before travel,no
+Somalia,Ethiopia,visa on arrival,no
+Somalia,Gabon,visa before travel,no
+Somalia,Ghana,visa before travel,no
+Somalia,Guinea,visa before travel,no
+Somalia,Guinea-Bissau,visa before travel,no
+Somalia,Kenya,visa before travel,no
+Somalia,Lesotho,visa before travel,no
+Somalia,Liberia,visa before travel,no
+Somalia,Libya,visa on arrival,no
+Somalia,Madagascar,visa before travel,no
+Somalia,Malawi,visa before travel,no
+Somalia,Mali,visa before travel,no
+Somalia,Mauritania,visa on arrival,no
+Somalia,Mauritius,visa before travel,no
+Somalia,Morocco,visa before travel,no
+Somalia,Mozambique,visa before travel,no
+Somalia,Namibia,visa before travel,no
+Somalia,Niger,visa before travel,no
+Somalia,Nigeria,visa before travel,no
+Somalia,Republic of the Congo,visa before travel,no
+Somalia,Rwanda,visa-free,no
+Somalia,Senegal,visa before travel,no
+Somalia,Seychelles,visa before travel,no
+Somalia,Sierra Leone,visa before travel,no
+Somalia,South Africa,visa before travel,no
+Somalia,South Sudan,visa before travel,no
+Somalia,Sudan,visa before travel,no
+Somalia,São Tomé and Príncipe,visa before travel,no
+Somalia,Tanzania,visa on arrival,no
+Somalia,The Gambia,visa before travel,no
+Somalia,Togo,visa before travel,no
+Somalia,Tunisia,visa on arrival,no
+Somalia,Uganda,visa on arrival,no
+Somalia,Zambia,visa before travel,no
+Somalia,Zimbabwe,visa before travel,no
+South Africa,Algeria,visa before travel,no
+South Africa,Angola,visa-free,yes
+South Africa,Benin,visa-free,yes
+South Africa,Botswana,visa-free,yes
+South Africa,Burkina Faso,visa before travel,yes
+South Africa,Burundi,visa before travel,no
+South Africa,Cabo Verde,visa-free,yes
+South Africa,Cameroon,visa before travel,yes
+South Africa,Central African Republic,visa before travel,yes
+South Africa,Chad,visa before travel,yes
+South Africa,Comoros,visa before travel,no
+South Africa,Côte d’Ivoire,visa before travel,yes
+South Africa,Democratic Republic of Congo,visa before travel,yes
+South Africa,Djibouti,visa before travel,no
+South Africa,Egypt,visa before travel,yes
+South Africa,Equatorial Guinea,visa before travel,yes
+South Africa,Eritrea,visa before travel,no
+South Africa,Eswatini,visa-free,yes
+South Africa,Ethiopia,visa before travel,yes
+South Africa,Gabon,visa-free,yes
+South Africa,Ghana,visa-free,yes
+South Africa,Guinea,visa before travel,yes
+South Africa,Guinea-Bissau,visa before travel,yes
+South Africa,Kenya,visa-free,yes
+South Africa,Lesotho,visa-free,yes
+South Africa,Liberia,visa before travel,yes
+South Africa,Libya,visa before travel,no
+South Africa,Madagascar,visa-free,no
+South Africa,Malawi,visa-free,yes
+South Africa,Mali,visa before travel,yes
+South Africa,Mauritania,visa before travel,no
+South Africa,Mauritius,visa-free,no
+South Africa,Morocco,visa before travel,yes
+South Africa,Mozambique,visa-free,yes
+South Africa,Namibia,visa-free,yes
+South Africa,Niger,visa before travel,yes
+South Africa,Nigeria,visa before travel,yes
+South Africa,Republic of the Congo,visa before travel,yes
+South Africa,Rwanda,visa before travel,yes
+South Africa,Senegal,visa before travel,yes
+South Africa,Seychelles,visa-free,no
+South Africa,Sierra Leone,visa before travel,yes
+South Africa,Somalia,visa before travel,no
+South Africa,South Sudan,visa before travel,no
+South Africa,Sudan,visa before travel,no
+South Africa,São Tomé and Príncipe,visa-free,yes
+South Africa,Tanzania,visa-free,no
+South Africa,The Gambia,visa before travel,yes
+South Africa,Togo,visa before travel,yes
+South Africa,Tunisia,visa-free,no
+South Africa,Uganda,visa before travel,no
+South Africa,Zambia,visa-free,yes
+South Africa,Zimbabwe,visa-free,yes
+South Sudan,Algeria,visa before travel,no
+South Sudan,Angola,visa before travel,no
+South Sudan,Benin,visa before travel,no
+South Sudan,Botswana,visa before travel,no
+South Sudan,Burkina Faso,visa before travel,no
+South Sudan,Burundi,visa on arrival,no
+South Sudan,Cabo Verde,visa before travel,no
+South Sudan,Cameroon,visa before travel,no
+South Sudan,Central African Republic,visa before travel,no
+South Sudan,Chad,visa before travel,no
+South Sudan,Comoros,visa before travel,no
+South Sudan,Côte d’Ivoire,visa before travel,no
+South Sudan,Democratic Republic of Congo,visa before travel,no
+South Sudan,Djibouti,visa before travel,no
+South Sudan,Egypt,visa before travel,no
+South Sudan,Equatorial Guinea,visa before travel,no
+South Sudan,Eritrea,visa before travel,no
+South Sudan,Eswatini,visa before travel,no
+South Sudan,Ethiopia,visa before travel,no
+South Sudan,Gabon,visa before travel,no
+South Sudan,Ghana,visa before travel,no
+South Sudan,Guinea,visa before travel,no
+South Sudan,Guinea-Bissau,visa before travel,no
+South Sudan,Kenya,visa-free,no
+South Sudan,Lesotho,visa before travel,no
+South Sudan,Liberia,visa before travel,no
+South Sudan,Libya,visa before travel,no
+South Sudan,Madagascar,visa before travel,no
+South Sudan,Malawi,visa before travel,no
+South Sudan,Mali,visa before travel,no
+South Sudan,Mauritania,visa before travel,no
+South Sudan,Mauritius,visa before travel,no
+South Sudan,Morocco,visa before travel,no
+South Sudan,Mozambique,visa before travel,no
+South Sudan,Namibia,visa before travel,no
+South Sudan,Niger,visa before travel,no
+South Sudan,Nigeria,visa before travel,no
+South Sudan,Republic of the Congo,visa before travel,no
+South Sudan,Rwanda,visa on arrival,no
+South Sudan,Senegal,visa before travel,no
+South Sudan,Seychelles,visa before travel,no
+South Sudan,Sierra Leone,visa before travel,no
+South Sudan,Somalia,visa before travel,no
+South Sudan,South Africa,visa before travel,no
+South Sudan,Sudan,visa before travel,no
+South Sudan,São Tomé and Príncipe,visa before travel,no
+South Sudan,Tanzania,visa-free,no
+South Sudan,The Gambia,visa before travel,no
+South Sudan,Togo,visa before travel,no
+South Sudan,Tunisia,visa before travel,no
+South Sudan,Uganda,visa-free,no
+South Sudan,Zambia,visa before travel,no
+South Sudan,Zimbabwe,visa before travel,no
+Sudan,Algeria,visa before travel,no
+Sudan,Angola,visa before travel,no
+Sudan,Benin,visa before travel,no
+Sudan,Botswana,visa before travel,no
+Sudan,Burkina Faso,visa before travel,no
+Sudan,Burundi,visa before travel,no
+Sudan,Cabo Verde,visa before travel,no
+Sudan,Cameroon,visa before travel,no
+Sudan,Central African Republic,visa before travel,no
+Sudan,Chad,visa before travel,no
+Sudan,Comoros,visa before travel,no
+Sudan,Côte d’Ivoire,visa before travel,no
+Sudan,Democratic Republic of Congo,visa before travel,no
+Sudan,Djibouti,visa before travel,no
+Sudan,Egypt,visa before travel,no
+Sudan,Equatorial Guinea,visa before travel,no
+Sudan,Eritrea,visa on arrival,no
+Sudan,Eswatini,visa before travel,no
+Sudan,Ethiopia,visa before travel,no
+Sudan,Gabon,visa before travel,no
+Sudan,Ghana,visa before travel,no
+Sudan,Guinea,visa before travel,no
+Sudan,Guinea-Bissau,visa before travel,no
+Sudan,Kenya,visa on arrival,no
+Sudan,Lesotho,visa before travel,no
+Sudan,Liberia,visa before travel,no
+Sudan,Libya,visa before travel,no
+Sudan,Madagascar,visa before travel,no
+Sudan,Malawi,visa before travel,no
+Sudan,Mali,visa before travel,no
+Sudan,Mauritania,visa before travel,no
+Sudan,Mauritius,visa before travel,no
+Sudan,Morocco,visa before travel,no
+Sudan,Mozambique,visa before travel,no
+Sudan,Namibia,visa before travel,no
+Sudan,Niger,visa before travel,no
+Sudan,Nigeria,visa before travel,no
+Sudan,Republic of the Congo,visa before travel,no
+Sudan,Rwanda,visa before travel,no
+Sudan,Senegal,visa before travel,no
+Sudan,Seychelles,visa before travel,no
+Sudan,Sierra Leone,visa before travel,no
+Sudan,Somalia,visa before travel,no
+Sudan,South Africa,visa before travel,no
+Sudan,South Sudan,visa before travel,no
+Sudan,São Tomé and Príncipe,visa before travel,no
+Sudan,Tanzania,visa before travel,no
+Sudan,The Gambia,visa before travel,no
+Sudan,Togo,visa before travel,no
+Sudan,Tunisia,visa before travel,no
+Sudan,Uganda,visa before travel,no
+Sudan,Zambia,visa before travel,no
+Sudan,Zimbabwe,visa before travel,no
+São Tomé and Príncipe,Algeria,visa before travel,no
+São Tomé and Príncipe,Angola,visa-free,yes
+São Tomé and Príncipe,Benin,visa before travel,yes
+São Tomé and Príncipe,Botswana,visa before travel,yes
+São Tomé and Príncipe,Burkina Faso,visa before travel,yes
+São Tomé and Príncipe,Burundi,visa before travel,no
+São Tomé and Príncipe,Cabo Verde,visa-free,yes
+São Tomé and Príncipe,Cameroon,visa before travel,yes
+São Tomé and Príncipe,Central African Republic,visa before travel,yes
+São Tomé and Príncipe,Chad,visa before travel,yes
+São Tomé and Príncipe,Comoros,visa before travel,no
+São Tomé and Príncipe,Côte d’Ivoire,visa before travel,yes
+São Tomé and Príncipe,Democratic Republic of Congo,visa before travel,yes
+São Tomé and Príncipe,Djibouti,visa before travel,no
+São Tomé and Príncipe,Egypt,visa before travel,yes
+São Tomé and Príncipe,Equatorial Guinea,visa-free,yes
+São Tomé and Príncipe,Eritrea,visa before travel,no
+São Tomé and Príncipe,Eswatini,visa before travel,yes
+São Tomé and Príncipe,Ethiopia,visa before travel,yes
+São Tomé and Príncipe,Gabon,visa-free,yes
+São Tomé and Príncipe,Ghana,visa-free,yes
+São Tomé and Príncipe,Guinea,visa before travel,yes
+São Tomé and Príncipe,Guinea-Bissau,visa-free,yes
+São Tomé and Príncipe,Kenya,visa before travel,yes
+São Tomé and Príncipe,Lesotho,visa before travel,yes
+São Tomé and Príncipe,Liberia,visa before travel,yes
+São Tomé and Príncipe,Libya,visa before travel,no
+São Tomé and Príncipe,Madagascar,visa before travel,no
+São Tomé and Príncipe,Malawi,visa before travel,yes
+São Tomé and Príncipe,Mali,visa before travel,yes
+São Tomé and Príncipe,Mauritania,visa before travel,no
+São Tomé and Príncipe,Mauritius,visa before travel,no
+São Tomé and Príncipe,Morocco,visa-free,yes
+São Tomé and Príncipe,Mozambique,visa-free,yes
+São Tomé and Príncipe,Namibia,visa before travel,yes
+São Tomé and Príncipe,Niger,visa before travel,yes
+São Tomé and Príncipe,Nigeria,visa before travel,yes
+São Tomé and Príncipe,Republic of the Congo,visa before travel,yes
+São Tomé and Príncipe,Rwanda,visa before travel,yes
+São Tomé and Príncipe,Senegal,visa before travel,yes
+São Tomé and Príncipe,Seychelles,visa before travel,no
+São Tomé and Príncipe,Sierra Leone,visa before travel,yes
+São Tomé and Príncipe,Somalia,visa before travel,no
+São Tomé and Príncipe,South Africa,visa before travel,yes
+São Tomé and Príncipe,South Sudan,visa before travel,no
+São Tomé and Príncipe,Sudan,visa before travel,no
+São Tomé and Príncipe,Tanzania,visa before travel,no
+São Tomé and Príncipe,The Gambia,visa before travel,yes
+São Tomé and Príncipe,Togo,visa-free,yes
+São Tomé and Príncipe,Tunisia,visa before travel,no
+São Tomé and Príncipe,Uganda,visa before travel,no
+São Tomé and Príncipe,Zambia,visa before travel,yes
+São Tomé and Príncipe,Zimbabwe,visa before travel,yes
+Tanzania,Algeria,visa on arrival,no
+Tanzania,Angola,visa on arrival,no
+Tanzania,Benin,visa on arrival,no
+Tanzania,Botswana,visa-free,no
+Tanzania,Burkina Faso,visa before travel,no
+Tanzania,Burundi,visa-free,no
+Tanzania,Cabo Verde,visa on arrival,no
+Tanzania,Cameroon,visa on arrival,no
+Tanzania,Central African Republic,visa on arrival,no
+Tanzania,Chad,visa before travel,no
+Tanzania,Comoros,visa on arrival,no
+Tanzania,Côte d’Ivoire,visa on arrival,no
+Tanzania,Democratic Republic of Congo,visa-free,no
+Tanzania,Djibouti,visa on arrival,no
+Tanzania,Egypt,visa on arrival,no
+Tanzania,Equatorial Guinea,visa on arrival,no
+Tanzania,Eritrea,visa before travel,no
+Tanzania,Eswatini,visa-free,no
+Tanzania,Ethiopia,visa on arrival,no
+Tanzania,Gabon,visa on arrival,no
+Tanzania,Ghana,visa-free,no
+Tanzania,Guinea,visa before travel,no
+Tanzania,Guinea-Bissau,visa before travel,no
+Tanzania,Kenya,visa-free,no
+Tanzania,Lesotho,visa-free,no
+Tanzania,Liberia,visa on arrival,no
+Tanzania,Libya,visa on arrival,no
+Tanzania,Madagascar,visa-free,no
+Tanzania,Malawi,visa-free,no
+Tanzania,Mali,visa before travel,no
+Tanzania,Mauritania,visa before travel,no
+Tanzania,Mauritius,visa-free,no
+Tanzania,Morocco,visa on arrival,no
+Tanzania,Mozambique,visa-free,no
+Tanzania,Namibia,visa-free,no
+Tanzania,Niger,visa before travel,no
+Tanzania,Nigeria,visa before travel,no
+Tanzania,Republic of the Congo,visa on arrival,no
+Tanzania,Rwanda,visa-free,no
+Tanzania,Senegal,visa on arrival,no
+Tanzania,Seychelles,visa-free,no
+Tanzania,Sierra Leone,visa before travel,no
+Tanzania,Somalia,visa before travel,no
+Tanzania,South Africa,visa-free,no
+Tanzania,South Sudan,visa-free,no
+Tanzania,Sudan,visa on arrival,no
+Tanzania,São Tomé and Príncipe,visa on arrival,no
+Tanzania,The Gambia,visa-free,no
+Tanzania,Togo,visa on arrival,no
+Tanzania,Tunisia,visa on arrival,no
+Tanzania,Uganda,visa-free,no
+Tanzania,Zambia,visa-free,no
+Tanzania,Zimbabwe,visa-free,no
+The Gambia,Algeria,visa-free,no
+The Gambia,Angola,visa-free,yes
+The Gambia,Benin,visa-free,yes
+The Gambia,Botswana,visa-free,yes
+The Gambia,Burkina Faso,visa-free,yes
+The Gambia,Burundi,visa-free,no
+The Gambia,Cabo Verde,visa-free,yes
+The Gambia,Cameroon,visa-free,yes
+The Gambia,Central African Republic,visa-free,yes
+The Gambia,Chad,visa-free,yes
+The Gambia,Comoros,visa-free,no
+The Gambia,Côte d’Ivoire,visa-free,yes
+The Gambia,Democratic Republic of Congo,visa-free,yes
+The Gambia,Djibouti,visa-free,no
+The Gambia,Egypt,visa-free,yes
+The Gambia,Equatorial Guinea,visa-free,yes
+The Gambia,Eritrea,visa-free,no
+The Gambia,Eswatini,visa-free,yes
+The Gambia,Ethiopia,visa-free,yes
+The Gambia,Gabon,visa-free,yes
+The Gambia,Ghana,visa-free,yes
+The Gambia,Guinea,visa-free,yes
+The Gambia,Guinea-Bissau,visa-free,yes
+The Gambia,Kenya,visa-free,yes
+The Gambia,Lesotho,visa-free,yes
+The Gambia,Liberia,visa-free,yes
+The Gambia,Libya,visa-free,no
+The Gambia,Madagascar,visa-free,no
+The Gambia,Malawi,visa-free,yes
+The Gambia,Mali,visa-free,yes
+The Gambia,Mauritania,visa-free,no
+The Gambia,Mauritius,visa-free,no
+The Gambia,Morocco,visa-free,yes
+The Gambia,Mozambique,visa-free,yes
+The Gambia,Namibia,visa-free,yes
+The Gambia,Niger,visa-free,yes
+The Gambia,Nigeria,visa-free,yes
+The Gambia,Republic of the Congo,visa-free,yes
+The Gambia,Rwanda,visa-free,yes
+The Gambia,Senegal,visa-free,yes
+The Gambia,Seychelles,visa-free,no
+The Gambia,Sierra Leone,visa-free,yes
+The Gambia,Somalia,visa-free,no
+The Gambia,South Africa,visa-free,yes
+The Gambia,South Sudan,visa-free,no
+The Gambia,Sudan,visa-free,no
+The Gambia,São Tomé and Príncipe,visa-free,yes
+The Gambia,Tanzania,visa-free,no
+The Gambia,Togo,visa-free,yes
+The Gambia,Tunisia,visa-free,no
+The Gambia,Uganda,visa-free,no
+The Gambia,Zambia,visa-free,yes
+The Gambia,Zimbabwe,visa-free,yes
+Togo,Algeria,visa-free,no
+Togo,Angola,visa-free,yes
+Togo,Benin,visa-free,yes
+Togo,Botswana,visa-free,yes
+Togo,Burkina Faso,visa-free,yes
+Togo,Burundi,visa-free,no
+Togo,Cabo Verde,visa-free,yes
+Togo,Cameroon,visa-free,yes
+Togo,Central African Republic,visa-free,yes
+Togo,Chad,visa-free,yes
+Togo,Comoros,visa-free,no
+Togo,Côte d’Ivoire,visa-free,yes
+Togo,Democratic Republic of Congo,visa-free,yes
+Togo,Djibouti,visa-free,no
+Togo,Egypt,visa-free,yes
+Togo,Equatorial Guinea,visa-free,yes
+Togo,Eritrea,visa-free,no
+Togo,Eswatini,visa-free,yes
+Togo,Ethiopia,visa-free,yes
+Togo,Gabon,visa-free,yes
+Togo,Ghana,visa-free,yes
+Togo,Guinea,visa-free,yes
+Togo,Guinea-Bissau,visa-free,yes
+Togo,Kenya,visa-free,yes
+Togo,Lesotho,visa-free,yes
+Togo,Liberia,visa-free,yes
+Togo,Libya,visa-free,no
+Togo,Madagascar,visa-free,no
+Togo,Malawi,visa-free,yes
+Togo,Mali,visa-free,yes
+Togo,Mauritania,visa-free,no
+Togo,Mauritius,visa-free,no
+Togo,Morocco,visa-free,yes
+Togo,Mozambique,visa-free,yes
+Togo,Namibia,visa-free,yes
+Togo,Niger,visa-free,yes
+Togo,Nigeria,visa-free,yes
+Togo,Republic of the Congo,visa-free,yes
+Togo,Rwanda,visa-free,yes
+Togo,Senegal,visa-free,yes
+Togo,Seychelles,visa-free,no
+Togo,Sierra Leone,visa-free,yes
+Togo,Somalia,visa-free,no
+Togo,South Africa,visa-free,yes
+Togo,South Sudan,visa-free,no
+Togo,Sudan,visa-free,no
+Togo,São Tomé and Príncipe,visa-free,yes
+Togo,Tanzania,visa-free,no
+Togo,The Gambia,visa-free,yes
+Togo,Tunisia,visa-free,no
+Togo,Uganda,visa-free,no
+Togo,Zambia,visa-free,yes
+Togo,Zimbabwe,visa-free,yes
+Tunisia,Algeria,visa-free,no
+Tunisia,Angola,visa-free,no
+Tunisia,Benin,visa before travel,no
+Tunisia,Botswana,visa before travel,no
+Tunisia,Burkina Faso,visa-free,no
+Tunisia,Burundi,visa before travel,no
+Tunisia,Cabo Verde,visa-free,no
+Tunisia,Cameroon,visa before travel,no
+Tunisia,Central African Republic,visa before travel,no
+Tunisia,Chad,visa before travel,no
+Tunisia,Comoros,visa before travel,no
+Tunisia,Côte d’Ivoire,visa-free,no
+Tunisia,Democratic Republic of Congo,visa before travel,no
+Tunisia,Djibouti,visa before travel,no
+Tunisia,Egypt,visa before travel,no
+Tunisia,Equatorial Guinea,visa-free,no
+Tunisia,Eritrea,visa before travel,no
+Tunisia,Eswatini,visa before travel,no
+Tunisia,Ethiopia,visa before travel,no
+Tunisia,Gabon,visa-free,no
+Tunisia,Ghana,visa before travel,no
+Tunisia,Guinea,visa-free,no
+Tunisia,Guinea-Bissau,visa-free,no
+Tunisia,Kenya,visa before travel,no
+Tunisia,Lesotho,visa before travel,no
+Tunisia,Liberia,visa before travel,no
+Tunisia,Libya,visa-free,no
+Tunisia,Madagascar,visa before travel,no
+Tunisia,Malawi,visa before travel,no
+Tunisia,Mali,visa-free,no
+Tunisia,Mauritania,visa-free,no
+Tunisia,Mauritius,visa-free,no
+Tunisia,Morocco,visa-free,no
+Tunisia,Mozambique,visa before travel,no
+Tunisia,Namibia,visa-free,no
+Tunisia,Niger,visa-free,no
+Tunisia,Nigeria,visa before travel,no
+Tunisia,Republic of the Congo,visa before travel,no
+Tunisia,Rwanda,visa before travel,no
+Tunisia,Senegal,visa-free,no
+Tunisia,Seychelles,visa-free,no
+Tunisia,Sierra Leone,visa before travel,no
+Tunisia,Somalia,visa before travel,no
+Tunisia,South Africa,visa-free,no
+Tunisia,South Sudan,visa before travel,no
+Tunisia,Sudan,visa before travel,no
+Tunisia,São Tomé and Príncipe,visa before travel,no
+Tunisia,Tanzania,visa before travel,no
+Tunisia,The Gambia,visa-free,no
+Tunisia,Togo,visa before travel,no
+Tunisia,Uganda,visa before travel,no
+Tunisia,Zambia,visa before travel,no
+Tunisia,Zimbabwe,visa before travel,no
+Uganda,Algeria,visa before travel,no
+Uganda,Angola,visa before travel,no
+Uganda,Benin,visa before travel,no
+Uganda,Botswana,visa-free,no
+Uganda,Burkina Faso,visa before travel,no
+Uganda,Burundi,visa-free,no
+Uganda,Cabo Verde,visa before travel,no
+Uganda,Cameroon,visa before travel,no
+Uganda,Central African Republic,visa before travel,no
+Uganda,Chad,visa before travel,no
+Uganda,Comoros,visa-free,no
+Uganda,Côte d’Ivoire,visa before travel,no
+Uganda,Democratic Republic of Congo,visa-free,no
+Uganda,Djibouti,visa before travel,no
+Uganda,Egypt,visa before travel,no
+Uganda,Equatorial Guinea,visa before travel,no
+Uganda,Eritrea,visa-free,no
+Uganda,Eswatini,visa-free,no
+Uganda,Ethiopia,visa before travel,no
+Uganda,Gabon,visa before travel,no
+Uganda,Ghana,visa-free,no
+Uganda,Guinea,visa before travel,no
+Uganda,Guinea-Bissau,visa before travel,no
+Uganda,Kenya,visa-free,no
+Uganda,Lesotho,visa-free,no
+Uganda,Liberia,visa before travel,no
+Uganda,Libya,visa before travel,no
+Uganda,Madagascar,visa-free,no
+Uganda,Malawi,visa-free,no
+Uganda,Mali,visa before travel,no
+Uganda,Mauritania,visa before travel,no
+Uganda,Mauritius,visa-free,no
+Uganda,Morocco,visa before travel,no
+Uganda,Mozambique,visa-free,no
+Uganda,Namibia,visa before travel,no
+Uganda,Niger,visa before travel,no
+Uganda,Nigeria,visa before travel,no
+Uganda,Republic of the Congo,visa before travel,no
+Uganda,Rwanda,visa-free,no
+Uganda,Senegal,visa before travel,no
+Uganda,Seychelles,visa-free,no
+Uganda,Sierra Leone,visa-free,no
+Uganda,Somalia,visa before travel,no
+Uganda,South Africa,visa before travel,no
+Uganda,South Sudan,visa-free,no
+Uganda,Sudan,visa before travel,no
+Uganda,São Tomé and Príncipe,visa before travel,no
+Uganda,Tanzania,visa-free,no
+Uganda,The Gambia,visa-free,no
+Uganda,Togo,visa before travel,no
+Uganda,Tunisia,visa before travel,no
+Uganda,Zambia,visa-free,no
+Uganda,Zimbabwe,visa-free,no
+Zambia,Algeria,visa before travel,no
+Zambia,Angola,visa-free,yes
+Zambia,Benin,visa before travel,yes
+Zambia,Botswana,visa-free,yes
+Zambia,Burkina Faso,visa before travel,yes
+Zambia,Burundi,visa on arrival,no
+Zambia,Cabo Verde,visa-free,yes
+Zambia,Cameroon,visa before travel,yes
+Zambia,Central African Republic,visa before travel,yes
+Zambia,Chad,visa before travel,yes
+Zambia,Comoros,visa-free,no
+Zambia,Côte d’Ivoire,visa before travel,yes
+Zambia,Democratic Republic of Congo,visa on arrival,yes
+Zambia,Djibouti,visa on arrival,no
+Zambia,Egypt,visa before travel,yes
+Zambia,Equatorial Guinea,visa before travel,yes
+Zambia,Eritrea,visa on arrival,no
+Zambia,Eswatini,visa-free,yes
+Zambia,Ethiopia,visa before travel,yes
+Zambia,Gabon,visa before travel,yes
+Zambia,Ghana,visa-free,yes
+Zambia,Guinea,visa before travel,yes
+Zambia,Guinea-Bissau,visa before travel,yes
+Zambia,Kenya,visa-free,yes
+Zambia,Lesotho,visa-free,yes
+Zambia,Liberia,visa-free,yes
+Zambia,Libya,visa before travel,no
+Zambia,Madagascar,visa-free,no
+Zambia,Malawi,visa-free,yes
+Zambia,Mali,visa before travel,yes
+Zambia,Mauritania,visa before travel,no
+Zambia,Mauritius,visa-free,no
+Zambia,Morocco,visa-free,yes
+Zambia,Mozambique,visa-free,yes
+Zambia,Namibia,visa-free,yes
+Zambia,Niger,visa before travel,yes
+Zambia,Nigeria,visa before travel,yes
+Zambia,Republic of the Congo,visa on arrival,yes
+Zambia,Rwanda,visa on arrival,yes
+Zambia,Senegal,visa before travel,yes
+Zambia,Seychelles,visa-free,no
+Zambia,Sierra Leone,visa before travel,yes
+Zambia,Somalia,visa before travel,no
+Zambia,South Africa,visa-free,yes
+Zambia,South Sudan,visa before travel,no
+Zambia,Sudan,visa before travel,no
+Zambia,São Tomé and Príncipe,visa-free,yes
+Zambia,Tanzania,visa-free,no
+Zambia,The Gambia,visa before travel,yes
+Zambia,Togo,visa before travel,yes
+Zambia,Tunisia,visa before travel,no
+Zambia,Uganda,visa-free,no
+Zambia,Zimbabwe,visa-free,yes
+Zimbabwe,Algeria,visa on arrival,no
+Zimbabwe,Angola,visa-free,yes
+Zimbabwe,Benin,visa before travel,yes
+Zimbabwe,Botswana,visa-free,yes
+Zimbabwe,Burkina Faso,visa before travel,yes
+Zimbabwe,Burundi,visa on arrival,no
+Zimbabwe,Cabo Verde,visa on arrival,yes
+Zimbabwe,Cameroon,visa before travel,yes
+Zimbabwe,Central African Republic,visa before travel,yes
+Zimbabwe,Chad,visa before travel,yes
+Zimbabwe,Comoros,visa on arrival,no
+Zimbabwe,Côte d’Ivoire,visa before travel,yes
+Zimbabwe,Democratic Republic of Congo,visa-free,yes
+Zimbabwe,Djibouti,visa before travel,no
+Zimbabwe,Egypt,visa on arrival,yes
+Zimbabwe,Equatorial Guinea,visa on arrival,yes
+Zimbabwe,Eritrea,visa before travel,no
+Zimbabwe,Eswatini,visa-free,yes
+Zimbabwe,Ethiopia,visa on arrival,yes
+Zimbabwe,Gabon,visa before travel,yes
+Zimbabwe,Ghana,visa-free,yes
+Zimbabwe,Guinea,visa before travel,yes
+Zimbabwe,Guinea-Bissau,visa before travel,yes
+Zimbabwe,Kenya,visa-free,yes
+Zimbabwe,Lesotho,visa-free,yes
+Zimbabwe,Liberia,visa before travel,yes
+Zimbabwe,Libya,visa before travel,no
+Zimbabwe,Madagascar,visa-free,no
+Zimbabwe,Malawi,visa-free,yes
+Zimbabwe,Mali,visa before travel,yes
+Zimbabwe,Mauritania,visa before travel,no
+Zimbabwe,Mauritius,visa-free,no
+Zimbabwe,Morocco,visa before travel,yes
+Zimbabwe,Mozambique,visa-free,yes
+Zimbabwe,Namibia,visa-free,yes
+Zimbabwe,Niger,visa before travel,yes
+Zimbabwe,Nigeria,visa before travel,yes
+Zimbabwe,Republic of the Congo,visa before travel,yes
+Zimbabwe,Rwanda,visa on arrival,yes
+Zimbabwe,Senegal,visa on arrival,yes
+Zimbabwe,Seychelles,visa-free,no
+Zimbabwe,Sierra Leone,visa before travel,yes
+Zimbabwe,Somalia,visa before travel,no
+Zimbabwe,South Africa,visa-free,yes
+Zimbabwe,South Sudan,visa before travel,no
+Zimbabwe,Sudan,visa before travel,no
+Zimbabwe,São Tomé and Príncipe,visa on arrival,yes
+Zimbabwe,Tanzania,visa-free,no
+Zimbabwe,The Gambia,visa before travel,yes
+Zimbabwe,Togo,visa before travel,yes
+Zimbabwe,Tunisia,visa before travel,no
+Zimbabwe,Uganda,visa-free,no
+Zimbabwe,Zambia,visa-free,yes
