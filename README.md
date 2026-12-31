@@ -35,7 +35,7 @@ The visa rules come from the 2026 Africa Visa Openness Index, which uses IATA da
 - I found no single published list of all 38 names. The list here combines three: 35 countries in 2022, Angola and São Tomé and Príncipe by May 2024, Malawi in 2025. The total matches the 38 reported to ICAO in September 2026.
 - Western Sahara is on the map and not in the index.
 - DR Congo and Tanzania belong to both the EAC and SADC and are counted in both.
-- Reports differ on how many countries have ratified SADC's 2005 movement protocol: seven in August 2026, six in September. It needs 11. The regional sources are linked on the map page.
+- SADC's 2005 movement protocol had seven ratifications in August 2026, [according to its executive secretary](https://www.sanews.gov.za/south-africa/sadc-executive-secretary-highlights-regional-progress-challenges-council-ministers). It needs 11. The other regional sources are linked on the map page.
 - Visa rules change. Check with an embassy before you travel.
 
 ## Sources
