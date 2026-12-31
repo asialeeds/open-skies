@@ -11,11 +11,14 @@ By Asia Leeds, Ph.D.
 - Egypt signed and asks 48 of the 53 other African nationalities for a visa before travel.
 - Benin, Guinea-Bissau, Rwanda, The Gambia and Togo signed and ask none.
 - Between two countries that have both signed, a visa is needed before travel in 629 of 1,406 cases. That is 45%.
+- Inside ECOWAS (12 countries) and CEMAC (6), no citizen of a member country needs a visa. In the EAC, 10 of 56 country pairs still need one before travel. In SADC, 40 of 240.
+- Travelers from the rest of Africa need a visa before travel in 255 of 288 pairs for CEMAC countries, 340 of 608 for SADC, 168 of 368 for the EAC and 177 of 504 for ECOWAS.
 
 ## Files
 
 - `data/countries.csv`: 54 countries, whether each signed, the source for the signature, and how many African nationalities enter with no visa, with a visa on arrival, or with a visa before travel.
 - `data/country_pairs.csv`: all 2,862 pairs, by destination and traveler's nationality.
+- `data/regional_blocs.csv`: the same counts for four regional blocs, between members and from the rest of Africa, with the member lists used.
 - `index.html`: the map page.
 
 ## Method
@@ -31,6 +34,8 @@ The visa rules come from the 2026 Africa Visa Openness Index, which uses IATA da
 - Signing is a political commitment. In September 2026, 24 countries were in the pilot project to put the market into practice.
 - I found no single published list of all 38 names. The list here combines three: 35 countries in 2022, Angola and São Tomé and Príncipe by May 2024, Malawi in 2025. The total matches the 38 reported to ICAO in September 2026.
 - Western Sahara is on the map and not in the index.
+- DR Congo and Tanzania belong to both the EAC and SADC and are counted in both.
+- Reports differ on how many countries have ratified SADC's 2005 movement protocol: seven in August 2026, six in September. It needs 11. The regional sources are linked on the map page.
 - Visa rules change. Check with an embassy before you travel.
 
 ## Sources

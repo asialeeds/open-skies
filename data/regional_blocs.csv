@@ -1,0 +1,9 @@
+region,bloc,members,travel,visa_free,visa_on_arrival,visa_before_travel,country_pairs
+West Africa,ECOWAS,Benin; Cabo Verde; Côte d’Ivoire; The Gambia; Ghana; Guinea; Guinea-Bissau; Liberia; Nigeria; Senegal; Sierra Leone; Togo,between members,132,0,0,132
+West Africa,ECOWAS,Benin; Cabo Verde; Côte d’Ivoire; The Gambia; Ghana; Guinea; Guinea-Bissau; Liberia; Nigeria; Senegal; Sierra Leone; Togo,from the rest of Africa,199,128,177,504
+Central Africa,CEMAC,Cameroon; Central African Republic; Chad; Republic of the Congo; Equatorial Guinea; Gabon,between members,30,0,0,30
+Central Africa,CEMAC,Cameroon; Central African Republic; Chad; Republic of the Congo; Equatorial Guinea; Gabon,from the rest of Africa,25,8,255,288
+East Africa,EAC,Burundi; Democratic Republic of Congo; Kenya; Rwanda; Somalia; South Sudan; Tanzania; Uganda,between members,39,7,10,56
+East Africa,EAC,Burundi; Democratic Republic of Congo; Kenya; Rwanda; Somalia; South Sudan; Tanzania; Uganda,from the rest of Africa,123,77,168,368
+Southern Africa,SADC,Angola; Botswana; Comoros; Democratic Republic of Congo; Eswatini; Lesotho; Madagascar; Malawi; Mauritius; Mozambique; Namibia; Seychelles; South Africa; Tanzania; Zambia; Zimbabwe,between members,156,44,40,240
+Southern Africa,SADC,Angola; Botswana; Comoros; Democratic Republic of Congo; Eswatini; Lesotho; Madagascar; Malawi; Mauritius; Mozambique; Namibia; Seychelles; South Africa; Tanzania; Zambia; Zimbabwe,from the rest of Africa,75,193,340,608
